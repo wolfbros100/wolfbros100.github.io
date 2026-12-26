@@ -41,7 +41,7 @@ Niekas šiose sąlygose neriboja teisių, kurias jums suteikia vartotojų teisė
 3. Kol pirkimo Google Play lange nepatvirtinote, galite jį uždaryti – niekas nenupirkta. Taip ištaisote ir bet kokią klaidą prieš užsakydami.
 4. Patvirtinus pirkimą, sutartis sudaryta, kai gaunate Google el. laišką, patvirtinantį pirkimą.
 
-- **Sutartis ir sąlygos:** šias sąlygas galite išsaugoti ar atsispausdinti iš šio puslapio; ankstesnes versijas atsiųsiu paprašius (15 skyrius). Pirkimo patvirtinimą siunčia Google el. paštu.
+- **Sutartis ir sąlygos:** šias sąlygas galite išsisaugoti arba atsispausdinti. Jei jos vėliau pasikeistų, parašykite man ir atsiųsiu tas, kurios galiojo jums perkant. Pirkimo patvirtinimą el. paštu atsiunčia Google.
 - **Kalbos:** sutartį galima sudaryti lietuvių ir anglų kalbomis.
 - **Kur galima pirkti:** pilną versiją galima įsigyti tik tose šalyse, kuriose ją siūlo Google Play.
 - **Mokėjimo būdai:** tie, kuriuos jūsų šalyje siūlo Google Play.
@@ -190,8 +190,6 @@ Failus, kuriuos pašalinate patys – patvirtinę perkėlimą į šiukšlinę, i
 - Naują versiją su jos data ir pakeitimų santrauka šiame puslapyje paskelbiu ne vėliau kaip prieš 30 dienų iki įsigaliojimo. Kai ji įsigalioja, programėlė parodo santrauką ir paprašo sutikti.
 - Jei nesutinkate, galite nebenaudoti programėlės ir ją pašalinti.
 - Pakeitimas niekada neatims nupirktos pilnos versijos. Jei programėlės pakeitimas pilną versiją jums pastebimai pablogintų, apie tai iš anksto pranešiu programėlėje ir šiame puslapyje, o jūs per 30 dienų galėsite nemokamai nutraukti sutartį ir atgauti pinigus, nebent leisiu pilną versiją naudoti nepakeistą.
-
-Ankstesnes šių sąlygų versijas atsiųsiu paprašius.
 
 ---
 
