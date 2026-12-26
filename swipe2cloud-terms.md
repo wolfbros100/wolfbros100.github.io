@@ -76,7 +76,7 @@ Before you buy, check that your phone is suitable.
 - **Another phone:** the full version belongs to the Google account you bought it with. When you install the app again or on another phone, it is restored if Google Play uses the same account.
 - **How long it lasts:** for as long as I offer the app and it works (sections 9 and 13). Updates do not take the full version away.
 
-I may change the limit of the free version only for a valid reason, for example if keeping the app running becomes more expensive or people get around the limit. I will announce it here 30 days before. It does not affect the full version.
+I may change the limit of the free version only for a valid reason, for example if keeping the app running becomes more expensive. I will announce it here 30 days before. It does not affect the full version.
 
 ---
 

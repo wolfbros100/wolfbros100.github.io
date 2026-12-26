@@ -76,7 +76,7 @@ Prieš pirkdami patikrinkite, ar jūsų telefonas tinka.
 - **Kitas telefonas:** pilna versija priklauso Google paskyrai, kuria pirkote. Įdiegus programėlę iš naujo arba kitame telefone, ji atkuriama, jei Google Play prisijungta ta pačia paskyra.
 - **Kiek laiko galioja:** tol, kol siūlau programėlę ir ji veikia (9 ir 13 skyriai). Atnaujinimai pilnos versijos neatima.
 
-Nemokamos versijos ribą galiu pakeisti tik dėl svarbios priežasties, pavyzdžiui, jei pabrangtų programėlės palaikymas arba žmonės ribą apeidinėtų. Apie tai čia paskelbsiu prieš 30 dienų. Pilnai versijai tai įtakos neturi.
+Nemokamos versijos ribą galiu pakeisti tik dėl svarbios priežasties, pavyzdžiui, jei pabrangtų programėlės palaikymas. Apie tai čia paskelbsiu prieš 30 dienų. Pilnai versijai tai įtakos neturi.
 
 ---
 
