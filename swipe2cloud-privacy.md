@@ -4,152 +4,100 @@ permalink: /swipe2cloud/privacy/
 
 # Privacy Policy — Swipe2Cloud
 
-**Effective date:** 2026-11-21
-**Version:** 1.1.1 (corrects section 1 and adds section 3.1; the app itself has not changed)
-**Developer:** Wolf Bros — wolfbros.100@gmail.com
+**Effective date:** [DATE]
+**Version:** 1.2
+**Lietuviškai:** [Privatumo politika](/swipe2cloud/privacy/lt/) — for people in Lithuania, the Lithuanian version prevails.
+
+Swipe2Cloud is made by [FIRST NAME SURNAME] (Wolf Bros), [ADDRESS], wolfbros.100@gmail.com. "I" and "me" in this policy mean this person, who is responsible for your personal data.
 
 ---
 
 ## 1. In short
 
-Swipe2Cloud is an Android app for sorting the photos and videos on your phone: swipe right to back an item up to **your own Google Drive**, swipe left to mark it for removal. Your photos and videos go straight from your phone to your Google Drive. The developer never receives them, and has no server of its own.
-
-What can reach the developer:
-
-- a **crash report**, and only if you say yes to sending them (section 4);
-- what you choose to send: an **email**, or a **review** on Google Play (section 3.1);
-- if you join a test of the app, possibly the **email address** you joined the test with (section 3.1);
-- **statistics from Google Play** that do not identify you (section 3.1).
-
-An earlier version of this policy (1.1) said that only crash reports can reach the developer. That was incomplete; this version corrects it.
-
-See also the [Terms of Use](/swipe2cloud/terms/).
+- Your photos and videos go straight from your phone to **your own Google Drive**. I never receive them, and I have no server.
+- What the app needs to work stays on your phone. I do not collect it.
+- The app has no advertising and no usage analytics. I do not sell your data.
+- I receive data only if you agree to send crash reports, buy the full version, or contact me.
 
 ---
 
-## 2. What the app uses on your phone
+## 2. Photos, videos and Google Drive
 
-### 2.1 Photos and videos
+- **Photos and videos.** The app asks for access to them so that it can show them to you and upload the ones you choose. If you allow access only to selected items, it shows only those.
+- **Google Drive.** The app sees only the folders it created and the files it uploaded itself. It adds a technical mark to each uploaded file so that it can recognise the file and not upload it twice.
+- **Google sign-in.** Google passes the app your email address, name and profile photo. The app uses them only to confirm that you signed in. It does not store them or send them to me.
 
-The app asks for access to the photos and videos on your phone, so it can show them to you one by one. If you allow access only to selected items, the app shows only those.
-
-- Items you swipe right are uploaded to a folder you choose in **your own Google Drive**.
-- Items you swipe left are never uploaded. When you finish, the app offers to move the items you sorted to your phone's **system trash**. This always goes through an Android confirmation dialog that you must approve; the app cannot delete anything on its own.
-
-### 2.2 Google sign-in and Google Drive
-
-You sign in with Google and allow the app to use Google Drive with the `drive.file` permission. With it, the app can see **only the files and folders it created itself** — nothing else in your Drive.
-
-- The app does not keep your password or a Google access token on the phone. When it needs to talk to Drive, it asks Android's Google services for a short-lived permission each time.
-- The app does not store your email address.
-
-### 2.3 What the app keeps on the phone
-
-To work, the app keeps a small amount of data **on your phone only**:
-
-- the list of items waiting to upload and their status;
-- the Drive folder you chose (its ID and name);
-- your settings (for example Wi-Fi-only uploads, video sound, crash reports on or off);
-- whether you have agreed to this policy and the Terms, and to which version;
-- how many items you have sorted in the free daily allowance, and when it started.
-
-None of this is sent to the developer. It is deleted when you clear the app's data (Android Settings → Apps → Swipe2Cloud → Storage → Clear data) or uninstall the app.
-
-### 2.4 What the app adds in your Google Drive
-
-For each uploaded file, the app saves a checksum (a SHA-256 fingerprint of the file's content) as a hidden property of that file in your Drive. It uses it to recognise a file that is already there, so the same photo is not uploaded twice. It stays in your Drive with the file.
+Google is responsible for how it handles data in your Google Drive: see [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ---
 
-## 3. Who receives your data
+## 3. Crash reports
 
-| Data | Who receives it |
-|------|-----------------|
-| Photos and videos you upload | **Google**, as the provider of your own Google Drive. Never the developer. |
-| Crash reports (only if you agree) | **Google**, through Firebase Crashlytics, on behalf of the developer. See section 4. |
-| Emails you send, reviews you post, the email address you joined a test with | **The developer**. See section 3.1. |
-| Everything else in section 2.3 | **Nobody.** It stays on your phone. |
+**Crash reports are off until you agree.** The app asks once, when you first open it. You can change your answer at any time in **Settings → Send crash reports**. Saying no changes nothing in how the app works.
 
-Your Google Drive is governed by Google's own [Privacy Policy](https://policies.google.com/privacy) and [Terms of Service](https://policies.google.com/terms).
-
-The app contains no advertising, no usage analytics and no social media integrations. Your data is not sold or used for advertising.
-
-### 3.1 Emails, reviews, tests and Google Play statistics
-
-**Emails.** If you write to the developer, the developer receives your email address and what you write, and uses it only to answer you (legitimate interest in answering, GDPR Art. 6(1)(f)). It is kept as long as needed to settle the matter. If the message is a complaint or a claim, it is kept, with the reply, until a legal claim about it can no longer be brought (Art. 6(1)(f): legitimate interest in establishing or defending legal claims).
-
-**Reviews.** A review you post on Google Play is shown to the developer in Google Play's developer console with the name Google Play shows for you. The developer can reply to it there. Google Play decides how reviews are published and kept.
-
-**Tests.** If you join a test of the app (for example a closed test on Google Play), the developer may see the email address you joined with — for example when testers are invited by email. It is used only to run the test (Art. 6(1)(f)); ask, and it is removed from the developer's test list.
-
-**Statistics.** Google Play shows the developer figures that do not identify you, such as installs per country and app crashes per phone model, which Android collects if you allowed it in your phone's settings.
-
----
-
-## 4. Crash reports
-
-When you first open the app, it asks whether to send crash reports. **They are off unless you tap "Send reports".** You can turn them on or off at any time in the app's **Settings → Send crash reports**.
-
-If you agree, then when something goes wrong in the app, a report is sent to **Firebase Crashlytics**, a Google service the developer uses to find and fix problems.
+If you agree, the app sends a report when something goes wrong. I use the reports only to find and fix problems.
 
 **A report contains:**
 
-- what went wrong in the app: the type of error and where in the app's code it happened;
-- your phone's model and Android version, and the app's version;
-- a random ID for this installation of the app, used to count how many installations a problem affects;
-- for a few known problems, counts and categories — for example whether an item was a photo or a video, a rough size range (such as "under 10 MB"), or the general shape of a file name (its length range, the kinds of characters in it, and its extension if it is a common photo or video extension).
+- what went wrong, where in the app and when;
+- the app version, phone model, Android version and technical details of the phone's state, such as free memory and screen rotation;
+- random IDs that show how many phones a problem affects;
+- for some problems, what kind of file it was: a photo or a video, its approximate size, and the length of its name and the types of characters in it, but never the name itself.
 
-As with any internet connection, the report reaches Google from your phone's **IP address**.
+As with any internet connection, the phone's IP address is also visible to the service that receives the report.
 
-**A report never contains:** your photos or videos, file or folder names, your Google account or email address, or the text of error messages (which could contain such details — the app removes it before a report is sent).
+**A report never contains** your photos or videos, file or folder names, your Google account, your email address, or anything about a purchase.
 
-**Retention:** Google keeps crash reports and the installation ID for **90 days**, after which they are deleted.
-
-**Legal basis:** your consent (GDPR Art. 6(1)(a)). You can withdraw it at any time in Settings; reports stop from that moment. Withdrawing does not affect reports already sent, which are deleted after 90 days. Because a report does not contain anything that identifies you, the developer cannot find a particular person's reports.
+The reports are processed for me by Google (Firebase Crashlytics). Google keeps them for 90 days and then starts deleting them.
 
 ---
 
-## 5. Security
+## 4. Buying the full version
 
-- All data the app sends — to Google Drive and to Crashlytics — is encrypted in transit (HTTPS/TLS).
-- The data the app keeps on the phone (section 2.3) is protected by Android's app sandbox, so other apps cannot read it. It is not additionally encrypted by the app.
+Google Play handles the payment. I never see your card or bank details.
+
+For each purchase, Google Play shows me the order number, date, status, product, price, tax and currency, the buyer's country (in some cases also the region, city and postcode) and the phone model. Google may also give me your name and email address.
+
+I need this data to carry out our contract, for example to answer you or give a refund, and to keep the records that tax and accounting law requires. That law requires me to keep them for **10 years**. The tax authority can see them when the law allows it.
 
 ---
 
-## 6. International transfers
+## 5. Emails and reviews
 
-Google may process uploaded files and crash reports in countries outside your own, including the United States. Google uses the European Commission's Standard Contractual Clauses for such transfers; see Google's [Privacy Policy](https://policies.google.com/privacy).
+- **Emails.** If you write to me, I use your email address and message only to answer you. I keep them until the matter is settled. If it is a complaint or a claim, I keep them for as long as it can be taken to court. If it concerns a purchase, I do this to carry out our contract; otherwise, because it is in my legitimate interest to answer you and to defend my rights.
+- **Reviews.** Google Play shows me your review and the name you use there. I may reply to it, because it is in my legitimate interest to help users and improve the app. Google Play stores the reviews.
+
+---
+
+## 6. Where data is kept and who receives it
+
+- I use Google services: Firebase Crashlytics for crash reports, Google Play for sales, and Gmail and Google Drive for emails and order records.
+- Google may process data outside the European Economic Area, including in the United States. It relies on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses. Details: [Firebase terms](https://firebase.google.com/terms/data-processing-terms) and [Google's Privacy Policy](https://policies.google.com/privacy).
+- I give data to an authority or a court only when the law requires it or when it handles a dispute between us.
+- Data is encrypted while it is being sent. Other apps cannot read what the app keeps on your phone.
 
 ---
 
 ## 7. Your rights
 
-If you are in the European Economic Area, you have the right to access, correct and delete your personal data, to restrict or object to its processing, to data portability, and to withdraw consent at any time.
+You can ask me to show you your personal data, correct it, delete it, limit its use, or give it to you in a common format. You can withdraw your consent to crash reports at any time; this does not affect reports already sent.
 
-In practice:
+**You can also object** to my use of your data where I rely on my legitimate interest (section 5).
 
-- **Data on your phone:** you control it fully — see and change your settings in the app, and delete everything by clearing the app's data or uninstalling it.
-- **Files in your Google Drive:** you manage them in Google Drive. You can also remove the app's access in your Google Account → Security → Third-party apps & services.
-- **Crash reports:** turn them off in Settings. Sent reports are deleted after 90 days.
+Write to wolfbros.100@gmail.com. It is free, and I answer within one month. If a request is complex, I may need up to two more months and will tell you why. I cannot delete what the law requires me to keep. I also cannot find a particular person's crash reports, because they do not show who sent them.
 
-You also have the right to complain to a data protection authority. In Lithuania this is the State Data Protection Inspectorate (Valstybinė duomenų apsaugos inspekcija, [vdai.lrv.lt](https://vdai.lrv.lt)); you may also contact the authority in your own country.
+I make no automated decisions about you.
 
-We answer requests sent to the email below within 30 days.
+If you are not satisfied, you can complain to the State Data Protection Inspectorate of Lithuania ([vdai.lrv.lt](https://vdai.lrv.lt)) or to the data protection authority in your country.
 
 ---
 
 ## 8. Children
 
-The app is not directed at children under 14. We do not knowingly collect personal data from children. If you believe a child has sent us data, contact us and we will delete what we can.
+The app is intended for adults. I do not knowingly collect children's personal data. If you believe a child has sent me data, write to me and I will delete it.
 
 ---
 
 ## 9. Changes to this policy
 
-When this policy changes in a way that matters, the version and date above are updated, and the app shows you what changed and asks you to agree again before you continue.
-
----
-
-## 10. Contact
-
-**Wolf Bros** — wolfbros.100@gmail.com
+If this policy changes in a way that matters, the app shows you what changed and asks you to agree again.
