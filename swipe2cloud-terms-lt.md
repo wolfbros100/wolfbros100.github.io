@@ -42,7 +42,7 @@ Niekas šiose sąlygose neriboja teisių, kurias jums suteikia vartotojų teisė
 4. Patvirtinus pirkimą, sutartis sudaryta, kai gaunate Google el. laišką, patvirtinantį pirkimą.
 
 - **Sutartis ir sąlygos:** šias sąlygas galite išsisaugoti arba atsispausdinti. Jei jos vėliau pasikeistų, parašykite man ir atsiųsiu tas, kurios galiojo jums perkant. Pirkimo patvirtinimą el. paštu atsiunčia Google.
-- **Kalbos:** sutartį galima sudaryti lietuvių ir anglų kalbomis.
+- **Kalbos:** pirkimo sutarties sąlygos yra lietuvių ir anglų kalbomis.
 - **Kur galima pirkti:** pilną versiją galima įsigyti tik tose šalyse, kuriose ją siūlo Google Play.
 - **Mokėjimo būdai:** tie, kuriuos jūsų šalyje siūlo Google Play.
 
