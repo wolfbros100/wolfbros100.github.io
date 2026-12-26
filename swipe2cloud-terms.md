@@ -42,7 +42,7 @@ Nothing in these Terms limits the rights that consumer law gives you and that ca
 4. Once you confirm, the contract is made when you receive Google's email confirming the purchase.
 
 - **Contract and Terms:** you can save or print these Terms. If they change later, write to me and I will send you the ones that applied when you bought. Google sends the purchase confirmation by email.
-- **Languages:** the contract can be made in Lithuanian and in English.
+- **Languages:** the terms of the purchase contract are available in Lithuanian and English.
 - **Where you can buy:** the full version can be bought only in the countries where Google Play offers it.
 - **Means of payment:** those that Google Play offers in your country.
 
