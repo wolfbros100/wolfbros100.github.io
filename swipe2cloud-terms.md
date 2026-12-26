@@ -41,7 +41,7 @@ Nothing in these Terms limits the rights that consumer law gives you and that ca
 3. Until you confirm the purchase in the Google Play window, you can close it and nothing is bought. This is also how you correct any mistake before you order.
 4. Once you confirm, the contract is made when you receive Google's email confirming the purchase.
 
-- **Contract and Terms:** you can save or print these Terms from this page; earlier versions are available on request (section 15). Google sends the purchase confirmation by email.
+- **Contract and Terms:** you can save or print these Terms. If they change later, write to me and I will send you the ones that applied when you bought. Google sends the purchase confirmation by email.
 - **Languages:** the contract can be made in Lithuanian and in English.
 - **Where you can buy:** the full version can be bought only in the countries where Google Play offers it.
 - **Means of payment:** those that Google Play offers in your country.
@@ -190,8 +190,6 @@ I may change these Terms only for a valid reason: a change in the law, a require
 - I publish the new version on this page at least 30 days before it takes effect, with its date and a summary of what changed. When it takes effect, the app shows the summary and asks you to agree.
 - If you do not agree, you can stop using the app and uninstall it.
 - A change will never take away the full version you bought. If a change to the app makes the full version noticeably worse for you, I tell you in advance in the app and on this page, and you can end the contract free of charge within 30 days and get your money back, unless I let you keep the full version unchanged.
-
-Earlier versions of these Terms are available on request.
 
 ---
 
