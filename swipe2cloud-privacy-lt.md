@@ -4,26 +4,26 @@ permalink: /swipe2cloud/privacy/lt/
 
 # Privatumo politika — Swipe2Cloud
 
-**Įsigalioja:** [DATA]
-**Versija:** 1.2
-**In English:** [Privacy Policy](/swipe2cloud/privacy/). Žmonėms Lietuvoje taikoma ši lietuviška versija.
+- **Įsigalioja:** [DATA]
+- **Versija:** 1.2
+- **In English:** [Privacy Policy](/swipe2cloud/privacy/). Žmonėms Lietuvoje taikoma ši lietuviška versija.
 
-Swipe2Cloud kuria [VARDAS PAVARDĖ] (Wolf Bros), [ADRESAS], wolfbros.100@gmail.com. Žodžiai „aš“ ir „man“ šioje politikoje reiškia šį asmenį – jis atsako už jūsų asmens duomenis.
+Swipe2Cloud kuria [VARDAS PAVARDĖ] (Wolf Bros), [ADRESAS], wolfbros.100@gmail.com. Už jūsų asmens duomenis, kuriuos gaunu, atsakau aš.
 
 ---
 
 ## 1. Trumpai
 
-- Jūsų nuotraukos ir vaizdo įrašai keliauja tiesiai iš telefono į **jūsų pačių Google Drive**. Aš jų niekada negaunu ir serverio neturiu.
-- Tai, ko programėlei reikia veikti, lieka jūsų telefone. Aš to nerenku.
-- Programėlėje nėra reklamos ir naudojimo stebėjimo. Jūsų duomenų neparduodu.
+- Jūsų nuotraukos ir vaizdo įrašai keliauja tiesiai iš telefono į **jūsų pačių Google Drive**. Aš jų negaunu ir nematau.
+- Duomenys, kurių programėlei reikia veikti, lieka jūsų telefone. Aš jų nerenku.
+- Programėlėje nėra reklamos, ir ji nestebi, kaip ja naudojatės. Jūsų duomenų neparduodu.
 - Duomenų gaunu tik tada, kai sutinkate siųsti klaidų ataskaitas, perkate pilną versiją arba man parašote.
 
 ---
 
 ## 2. Nuotraukos, vaizdo įrašai ir Google Drive
 
-- **Nuotraukos ir vaizdo įrašai.** Programėlė prašo prieigos, kad galėtų juos jums parodyti ir įkelti tuos, kuriuos pasirenkate. Jei leidžiate matyti tik dalį, ji rodo tik juos.
+- **Nuotraukos ir vaizdo įrašai.** Programėlė prašo prieigos, kad galėtų juos jums parodyti ir įkelti tuos, kuriuos pasirenkate. Jei leidžiate matyti tik dalį, ji rodo tik tą dalį.
 - **Google Drive.** Programėlė mato tik savo sukurtus aplankus ir savo įkeltus failus. Prie kiekvieno įkelto failo ji prideda techninę žymą, kad failą atpažintų ir neįkeltų dukart.
 - **Google prisijungimas.** Google perduoda programėlei jūsų el. pašto adresą, vardą ir profilio nuotrauką. Programėlė juos naudoja tik patvirtinti, kad prisijungėte. Ji jų nesaugo ir man nesiunčia.
 
@@ -33,7 +33,7 @@ Už duomenis jūsų Google Drive atsako Google: žr. [Google privatumo politiką
 
 ## 3. Klaidų ataskaitos
 
-**Klaidų ataskaitos išjungtos, kol nesutinkate.** Programėlė paklausia vieną kartą, kai ją atidarote pirmą kartą. Savo pasirinkimą galite bet kada pakeisti: **Settings → Send crash reports**. Jei nesutinkate, programėlė veikia lygiai taip pat.
+**Klaidų ataskaitos išjungtos, kol nesutinkate.** Pirmą kartą atidarius, programėlė paklausia, ar jas siųsti. Pasirinkimą galite bet kada pakeisti: **Settings → Send crash reports**. Jei nesutinkate, programėlė veikia lygiai taip pat.
 
 Jei sutinkate, įvykus klaidai programėlė išsiunčia ataskaitą. Ataskaitas naudoju tik klaidoms rasti ir taisyti.
 
@@ -41,7 +41,7 @@ Jei sutinkate, įvykus klaidai programėlė išsiunčia ataskaitą. Ataskaitas n
 
 - kokia klaida įvyko, kurioje programėlės vietoje ir kada;
 - programėlės versija, telefono modelis, Android versija ir techninė telefono būsena, pavyzdžiui, laisva atmintis ir ekrano pasukimas;
-- atsitiktiniai ID, rodantys, kiek telefonų klaida paliečia;
+- atsitiktiniai numeriai, pagal kuriuos matau, keliuose telefonuose klaida kartojasi;
 - kai kurioms klaidoms – koks tai buvo failas: nuotrauka ar vaizdo įrašas, apytikslis jo dydis, vardo ilgis ir kokių rūšių ženklai jame yra, bet niekada ne pats vardas.
 
 Kaip ir bet kurio interneto ryšio metu, ataskaitą gaunanti paslauga mato ir telefono IP adresą.
@@ -85,8 +85,6 @@ Galite prašyti, kad parodyčiau jūsų asmens duomenis, juos ištaisyčiau, iš
 **Taip pat galite nesutikti**, kad naudočiau jūsų duomenis, kai remiuosi savo teisėtu interesu (5 skyrius).
 
 Rašykite wolfbros.100@gmail.com. Tai nemokama, atsakau per vieną mėnesį. Jei prašymas sudėtingas, gali prireikti dar iki dviejų mėnesių – tada pranešiu, kodėl. Negaliu ištrinti to, ką saugoti reikalauja įstatymas. Taip pat negaliu rasti konkretaus žmogaus klaidų ataskaitų, nes jose nematyti, kas jas siuntė.
-
-Automatinių sprendimų dėl jūsų nepriimu.
 
 Jei atsakymas netenkina, galite pateikti skundą Valstybinei duomenų apsaugos inspekcijai ([vdai.lrv.lt](https://vdai.lrv.lt)) arba savo šalies duomenų apsaugos institucijai.
 

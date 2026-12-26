@@ -4,19 +4,19 @@ permalink: /swipe2cloud/privacy/
 
 # Privacy Policy — Swipe2Cloud
 
-**Effective date:** [DATE]
-**Version:** 1.2
-**Lietuviškai:** [Privatumo politika](/swipe2cloud/privacy/lt/) — for people in Lithuania, the Lithuanian version prevails.
+- **Effective date:** [DATE]
+- **Version:** 1.2
+- **Lietuviškai:** [Privatumo politika](/swipe2cloud/privacy/lt/). For people in Lithuania, the Lithuanian version applies.
 
-Swipe2Cloud is made by [FIRST NAME SURNAME] (Wolf Bros), [ADDRESS], wolfbros.100@gmail.com. "I" and "me" in this policy mean this person, who is responsible for your personal data.
+Swipe2Cloud is made by [FIRST NAME SURNAME] (Wolf Bros), [ADDRESS], wolfbros.100@gmail.com. I am responsible for the personal data I receive from you.
 
 ---
 
 ## 1. In short
 
-- Your photos and videos go straight from your phone to **your own Google Drive**. I never receive them, and I have no server.
-- What the app needs to work stays on your phone. I do not collect it.
-- The app has no advertising and no usage analytics. I do not sell your data.
+- Your photos and videos go straight from your phone to **your own Google Drive**. I never receive or see them.
+- The data the app needs to work stays on your phone. I do not collect it.
+- The app has no advertising and does not track how you use it. I do not sell your data.
 - I receive data only if you agree to send crash reports, buy the full version, or contact me.
 
 ---
@@ -33,7 +33,7 @@ Google is responsible for how it handles data in your Google Drive: see [Google'
 
 ## 3. Crash reports
 
-**Crash reports are off until you agree.** The app asks once, when you first open it. You can change your answer at any time in **Settings → Send crash reports**. Saying no changes nothing in how the app works.
+**Crash reports are off until you agree.** When you first open the app, it asks whether to send them. You can change your answer at any time in **Settings → Send crash reports**. Saying no changes nothing in how the app works.
 
 If you agree, the app sends a report when something goes wrong. I use the reports only to find and fix problems.
 
@@ -41,7 +41,7 @@ If you agree, the app sends a report when something goes wrong. I use the report
 
 - what went wrong, where in the app and when;
 - the app version, phone model, Android version and technical details of the phone's state, such as free memory and screen rotation;
-- random IDs that show how many phones a problem affects;
+- random numbers that show me on how many phones the problem occurs;
 - for some problems, what kind of file it was: a photo or a video, its approximate size, and the length of its name and the types of characters in it, but never the name itself.
 
 As with any internet connection, the phone's IP address is also visible to the service that receives the report.
@@ -85,8 +85,6 @@ You can ask me to show you your personal data, correct it, delete it, limit its 
 **You can also object** to my use of your data where I rely on my legitimate interest (section 5).
 
 Write to wolfbros.100@gmail.com. It is free, and I answer within one month. If a request is complex, I may need up to two more months and will tell you why. I cannot delete what the law requires me to keep. I also cannot find a particular person's crash reports, because they do not show who sent them.
-
-I make no automated decisions about you.
 
 If you are not satisfied, you can complain to the State Data Protection Inspectorate of Lithuania ([vdai.lrv.lt](https://vdai.lrv.lt)) or to the data protection authority in your country.
 
