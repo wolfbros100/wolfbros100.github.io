@@ -8,7 +8,7 @@ permalink: /swipe2cloud/privacy/lt/
 - **Versija:** 1.2
 - **In English:** [Privacy Policy](/swipe2cloud/privacy/). Žmonėms Lietuvoje taikoma ši lietuviška versija.
 
-Swipe2Cloud kuria [VARDAS PAVARDĖ] (Wolf Bros), [ADRESAS], wolfbros.100@gmail.com. Už jūsų asmens duomenis, kuriuos gaunu, atsakau aš.
+Swipe2Cloud kuria [VARDAS PAVARDĖ] (Google Play – Wolf Bros), [ADRESAS], wolfbros.100@gmail.com. Už jūsų asmens duomenis, kuriuos gaunu, atsakau aš.
 
 ---
 
