@@ -24,33 +24,33 @@ Swipe2Cloud kuria ir parduoda **[VARDAS PAVARDĖ]**. Dirbu Lietuvoje pagal indiv
 
 ## 2. Sąlygos ir pirkimas
 
-Šios sąlygos galioja, kai naudojatės programėle ir kai perkate jos pilną versiją. Su jomis sutinkate programėlėje. Kaip tvarkomi jūsų duomenys, parašyta [privatumo politikoje](/swipe2cloud/privacy/lt/).
+Šios sąlygos galioja, kai naudojatės programėle ir kai perkate jos pilną versiją. Su jomis sutinkate programėlėje. Teisių, kurias jums suteikia įstatymai, jos nemažina.
 
-Sąlygos nemažina teisių, kurias jums suteikia įstatymai.
+Kaip tvarkomi jūsų duomenys, parašyta [privatumo politikoje](/swipe2cloud/privacy/lt/).
 
-**Kaip perkama pilna versija**
+**Kaip nusipirkti pilną versiją**
 
-1. Programėlėje paspaudžiate pirkimo mygtuką.
-2. Atsidaro Google Play langas. Jame matote, ką perkate, kainą ir mokėjimo būdą.
+1. Programėlėje paspauskite pirkimo mygtuką.
+2. Atsidarys Google Play langas. Jame matysite, ką perkate, kainą ir mokėjimo būdą.
 3. Jei apsigalvojote ar suklydote, langą uždarykite – nieko nenusipirksite.
-4. Jei pirkimą patvirtinate, Google atsiunčia patvirtinimą el. paštu. Gavus šį laišką, sutartis sudaryta.
+4. Jei viskas gerai, pirkimą patvirtinkite. Google atsiųs patvirtinimą el. paštu. Gavus šį laišką, sutartis sudaryta.
 
 **Ką dar verta žinoti**
 
-- **Sąlygų kopija:** sąlygas galite išsisaugoti arba atsispausdinti. Jei jos vėliau pasikeistų, parašykite man ir atsiųsiu tas, kurios galiojo jums perkant.
+- **Sąlygų kopija:** sąlygas galite išsisaugoti arba atsispausdinti. Jei vėliau prireiks tų, kurios galiojo jums perkant, parašykite man ir atsiųsiu.
 - **Kalbos:** pirkimo sutarties sąlygos yra lietuvių ir anglų kalbomis.
-- **Šalys ir mokėjimo būdai:** pirkti galima ten, kur pilną versiją siūlo Google Play, ir tais būdais, kuriuos Google Play siūlo jūsų šalyje.
+- **Šalys ir mokėjimo būdai:** pirkti galite ten, kur pilną versiją siūlo Google Play, ir tais būdais, kuriuos Google Play siūlo jūsų šalyje.
 
 ---
 
 ## 3. Ką daro programėlė
 
-- **Braukiate į dešinę:** nuotrauka ar vaizdo įrašas įkeliamas į jūsų pasirinktą aplanką jūsų Google Drive.
+- **Braukiate į dešinę:** nuotrauka ar vaizdo įrašas įkeliamas į jūsų pasirinktą Google Drive aplanką.
 - **Braukiate į kairę:** failas pažymimas perkelti į telefono šiukšlinę. Jis neįkeliamas.
 - **Kai baigiate:** programėlė pasiūlo perkelti surūšiuotus failus į telefono šiukšlinę. Kiekvieną perkėlimą patvirtinate patys Android lange. Įkeltus failus ji siūlo perkelti tik patikrinusi, kad jie jau yra jūsų Google Drive.
-- **Vienu kartu** galima surūšiuoti iki 500 failų.
+- **Vienu kartu** galite surūšiuoti iki 500 failų.
 
-Jūsų nuotraukos ir vaizdo įrašai keliauja tiesiai iš telefono į jūsų Google Drive. Aš jų negaunu ir nematau. Google Drive programėlė mato tik savo sukurtus aplankus ir savo įkeltus failus.
+Jūsų nuotraukos ir vaizdo įrašai keliauja tiesiai iš telefono į jūsų Google Drive. Aš jų negaunu ir nematau. Jokių teisių į juos neįgyju. Google Drive programėlė mato tik savo sukurtus aplankus ir savo įkeltus failus.
 
 ---
 
@@ -71,10 +71,12 @@ Prieš pirkdami patikrinkite, ar jūsų telefonas tinka.
 
 **Pilna versija.** Šios ribos nebėra. Visa kita veikia taip pat.
 
-- **Kaina:** ją su mokesčiais matote Google Play prieš pirkdami. Mokate vieną kartą, tai ne prenumerata. Jei kaina vėliau pasikeistų, jums tai įtakos neturės.
+- **Kaina:** ją su mokesčiais matote Google Play prieš pirkdami. Mokate vieną kartą, tai ne prenumerata. Jei kaina vėliau pasikeis, jums primokėti nereikės.
 - **Mokėjimas:** jį tvarko Google Play. Jūsų kortelės ar banko duomenų aš nematau.
 - **Kitas telefonas:** pilna versija priklauso Google paskyrai, kuria pirkote. Įdiegus programėlę iš naujo arba kitame telefone, ji atkuriama, jei Google Play prisijungta ta pačia paskyra.
-- **Kiek laiko galioja:** tol, kol siūlau programėlę ir ji veikia (9 ir 13 skyriai). Atnaujinimai pilnos versijos neatima.
+- **Kiek laiko galioja:** tol, kol siūlau programėlę ir ji veikia (9 ir 12 skyriai). Atnaujinimai pilnos versijos neatima.
+
+Programėle galite nustoti naudotis bet kada. Pilna versija lieka jūsų Google paskyroje, todėl vėliau galėsite ją atkurti.
 
 ---
 
@@ -84,16 +86,13 @@ Prieš pirkdami patikrinkite, ar jūsų telefonas tinka.
 
 **Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man, priežasties nurodyti nereikia. Pinigus grąžinsiu per 14 dienų, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir forma yra priede.
 
-Jei pilna versija neveikia taip, kaip aprašyta, galioja 8 skyrius.
-
 ---
 
 ## 7. Pinigų grąžinimas
 
-- Jei pilna versija neveikia taip, kaip aprašyta, turite 8 skyriuje nurodytas teises, tarp jų ir teisę atgauti pinigus.
-- Kitais atvejais pinigus grąžinu tik tada, kai to reikalauja įstatymas.
-- Google Play gali grąžinti pinigus ir pagal savo taisykles.
-- Pinigai grąžinami per Google Play tuo pačiu būdu, kuriuo mokėjote.
+Pinigus grąžinu, kai to reikalauja įstatymas, tarp jų – kai turite teisę atsisakyti pirkimo (6 skyrius) arba kai pilna versija neveikia taip, kaip aprašyta, ir turite teisę atgauti pinigus (8 skyrius). Google Play gali juos grąžinti ir pagal savo taisykles.
+
+Pinigus gaunate per Google Play tuo pačiu būdu, kuriuo mokėjote.
 
 ---
 
@@ -101,31 +100,31 @@ Jei pilna versija neveikia taip, kaip aprašyta, galioja 8 skyrius.
 
 Jei esate vartotojas Europos ekonominėje erdvėje, įstatymas jums suteikia garantiją skaitmeniniam turiniui.
 
+- **Kaip kreiptis.** Parašykite el. paštu (1 skyrius) ir nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
 - **Kiek laiko atsakau.** Lietuvoje – **2 metus** nuo pirkimo, kitose šalyse – tiek, kiek numato jų įstatymai, bet ne trumpiau kaip 2 metus. Atsakau už trūkumą, kuris jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad pilna versija veikė, turiu aš.
 - **Ko galite prašyti.** Pirmiausia – kad trūkumą nemokamai ir per protingą laiką ištaisyčiau.
-- **Kada galite prašyti sumažinti kainą arba grąžinti visus pinigus.** Kai trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, trūkumas pasikartoja arba yra rimtas. Dėl nedidelio trūkumo sutarties nutraukti negalima.
+- **Kada galite prašyti sumažinti kainą arba grąžinti visus pinigus.** Kai trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, trūkumas pasikartoja arba yra rimtas. Jei trūkumas nedidelis, galite prašyti sumažinti kainą, bet ne grąžinti visus pinigus.
 - **Kada gausite pinigus.** Per 14 dienų nuo prašymo, per Google Play, be jokių mokesčių.
-- **Kaip kreiptis.** Parašykite el. paštu (1 skyrius) ir nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
-- **Ko galiu paprašyti jūsų.** Kad rasčiau priežastį, galiu paprašyti, pavyzdžiui, telefono modelio ir Android versijos arba ką nors išbandyti telefone. Prašau tik to, kas būtina ir jums paprasčiausia. Jei nepadedate arba telefonas neatitinka 4 skyriaus reikalavimų, įrodyti trūkumą turite jūs.
+- **Ko galiu paprašyti jūsų.** Kad rasčiau priežastį, galiu paprašyti, pavyzdžiui, telefono modelio ir Android versijos arba ką nors išbandyti telefone. Prašau tik to, kas būtina ir jums paprasčiausia. Be šios pagalbos, taip pat jei telefonas neatitinka 4 skyriaus reikalavimų, trūkumą turite įrodyti jūs.
 
 ---
 
 ## 9. Atnaujinimai
 
-Ne trumpiau kaip **2 metus** nuo jūsų pirkimo leidžiu atnaujinimus, kad programėlė būtų saugi ir veiktų su Android ir Google Drive. Juos gaunate per Google Play nemokamai.
+Ne trumpiau kaip **2 metus** nuo jūsų pirkimo leidžiu atnaujinimus, kad programėlė būtų saugi ir veiktų su Android ir Google Drive. Juos gaunate nemokamai per Google Play. Ten pat parašyta, kas naujo.
 
-Jei pranešiu, kad atnaujinimas būtinas ir kas bus jo neįdiegus, įdiekite jį per protingą laiką. Už trūkumą, kuris atsirado tik todėl, kad jo neįdiegėte, neatsakau, nebent suklaidino mano nurodymai.
-
-Jei nuspręsčiau programėlės nebesiūlyti, apie tai pranešiu programėlėje ir šiame puslapyje prieš 3 mėnesius. Jūsų teisės pagal 8 skyrių išlieka.
+Jei nuspręsiu programėlės nebesiūlyti, prieš 3 mėnesius apie tai parašysiu programėlėje ir šiame puslapyje. 8 skyriuje nurodytos teisės jums lieka.
 
 ---
 
 ## 10. Kad neprarastumėte nuotraukų
 
+Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs.
+
 - **Prieš patvirtindami perkėlimą į šiukšlinę ir prieš ją ištuštindami** patikrinkite, ar viskas, ko reikia, yra jūsų Google Drive.
 - Į kairę braukti failai į Google Drive neįkeliami.
 - Šiukšlinėje failai laikomi ribotą laiką, kurį nustato Android. Kol jis nepasibaigė, failus galite atkurti, pavyzdžiui, telefono galerijoje. Vėliau Android juos ištrina visam laikui.
-- Kiekvieną įkeltą failą programėlė palygina su originalu. Jei jie nesutampa, ji pašalina blogą kopiją iš Google Drive, o originalas lieka telefone ir jį galima įkelti dar kartą.
+- Kiekvieną įkeltą failą programėlė palygina su originalu. Jei jie nesutampa, ji pašalina blogą kopiją iš Google Drive, o originalas lieka telefone ir jį galite įkelti dar kartą.
 
 ---
 
@@ -137,43 +136,27 @@ Jei nuspręsčiau programėlės nebesiūlyti, apie tai pranešiu programėlėje 
 
 ---
 
-## 12. Jūsų nuotraukos
+## 12. Google paslaugos
 
-Jūsų nuotraukos ir vaizdo įrašai lieka jūsų. Jokių teisių į juos neįgyju.
-
----
-
-## 13. Google paslaugos
-
-Programėlei reikia Google Play, Google paskyros ir Google Drive. Google paslaugoms galioja Google sąlygos, ir aš jų nevaldau. Jei Google ką nors pakeis ir programėlė nustos veikti, stengsiuosi ją pataisyti atnaujinimu. Jūsų teisės pagal 8 skyrių išlieka.
+Programėlei reikia Google Play, Google paskyros ir Google Drive. Šias paslaugas valdo Google, ir joms galioja Google sąlygos. Jei Google ką nors pakeis ir programėlė nustos veikti, stengsiuosi ją pataisyti atnaujinimu. 8 skyriuje nurodytos teisės jums lieka.
 
 ---
 
-## 14. Atsakomybė
+## 13. Atsakomybė
 
 Atsakau taip, kaip numato įstatymai. Šios sąlygos mano atsakomybės nemažina.
 
-Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs. Prieš tai atlikite 10 skyriuje nurodytą patikrą.
+---
+
+## 14. Sąlygų pakeitimai
+
+Sąlygas galiu keisti, kai pasikeičia įstatymai, Google ar Android reikalavimai arba programėlės funkcijos, dėl saugumo arba kad tekstas būtų aiškesnis.
+
+Naujausios sąlygos visada yra šiame puslapyje. Jei pakeitimas svarbus, programėlė parodo, kas pasikeitė, ir paprašo sutikti iš naujo.
 
 ---
 
-## 15. Sąlygų pakeitimai
-
-Sąlygas galiu keisti tik dėl svarbios priežasties: pasikeitus įstatymams, Google ar Android reikalavimams, programėlės funkcijoms, dėl saugumo arba kad tekstas būtų aiškesnis.
-
-- Naujas sąlygas paskelbsiu šiame puslapyje, o atnaujinta programėlė parodys, kas pasikeitė, ir paprašys sutikti.
-- Jei nesutinkate, galite programėle nebesinaudoti.
-- Nupirktos pilnos versijos pakeitimai neatima. Jei dėl programėlės pakeitimo pilna versija jums taptų pastebimai blogesnė, iš anksto pranešiu programėlėje ir šiame puslapyje. Tada per 30 dienų galėsite nutraukti sutartį ir atgauti pinigus, nebent leisiu toliau naudotis nepakeista versija.
-
----
-
-## 16. Jei nebenorite naudotis
-
-Programėle galite nustoti naudotis bet kada. Pilna versija lieka jūsų Google paskyroje, todėl vėliau galėsite ją atkurti.
-
----
-
-## 17. Skundai
+## 15. Skundai
 
 Pirmiausia parašykite man (1 skyrius). Atsakysiu nemokamai per 14 dienų. Jei nesutiksiu, raštu paaiškinsiu kodėl ir pridėsiu dokumentų kopijas.
 
@@ -181,7 +164,7 @@ Jei nesusitarsime, per 1 metus nuo kreipimosi į mane galite kreiptis į Valstyb
 
 ---
 
-## 18. Teisė ir teismai
+## 16. Teisė ir teismai
 
 Šioms sąlygoms taikoma Lietuvos teisė. Jei esate vartotojas, jums lieka ir visos teisės, kurias privalomai suteikia šalies, kurioje gyvenate, įstatymai. Galite kreiptis ir į tos šalies teismą.
 
