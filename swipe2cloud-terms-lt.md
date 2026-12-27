@@ -85,7 +85,7 @@ Programėle galite nustoti naudotis bet kada. Pilna versija lieka jūsų Google 
 
 **Perkant per Google Play – paprastai ne.** Google Play nurodo, kad pirkdami skaitmeninį turinį sutinkate jį gauti iš karto ir patvirtinate, kad dėl to netenkate teisės per 14 dienų atsisakyti sutarties.
 
-**Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man, priežasties nurodyti nereikia. Pinigus grąžinsiu per 14 dienų, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir forma yra priede.
+**Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man, kad tokio patvirtinimo negavote, ir nurodykite Google Play užsakymo numerį. Pinigus grąžinsiu per 14 dienų nuo tos dienos, kai gausiu jūsų laišką, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir atsisakymo forma yra [šio puslapio pabaigoje](#priedas-oficialus-tekstas-apie-atsisakymą).
 
 ---
 
@@ -101,20 +101,20 @@ Pinigai grąžinami per Google Play, paprastai tuo pačiu būdu, kuriuo mokėjot
 
 Jei esate vartotojas Europos ekonominėje erdvėje, įstatymas jums suteikia garantiją skaitmeniniam turiniui.
 
-- **Kaip kreiptis.** Parašykite el. paštu (1 skyrius) ir nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
-- **Kiek laiko atsakau.** Lietuvoje – **2 metus** nuo pirkimo, kitose šalyse – tiek, kiek numato jų įstatymai, bet ne trumpiau kaip 2 metus. Atsakau už trūkumą, kuris jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad pilna versija veikė, turiu aš.
+- **Kaip kreiptis.** Parašykite el. paštu (1 skyrius), kas neveikia ir kada tai nutinka. Nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
+- **Kiek laiko galioja garantija.** **2 metus** nuo pirkimo dienos arba ilgiau, jei taip numato šalies, kurioje gyvenate, įstatymai. Jei per šį laiką paaiškėja, kad pilna versija neveikia taip, kaip aprašyta, parašykite man. Garantija taikoma trūkumams, kurie jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad perkant jo nebuvo, turiu aš.
 - **Ko galite prašyti.** Pirmiausia – kad trūkumą nemokamai ir per protingą laiką ištaisyčiau.
-- **Kada galite prašyti sumažinti kainą arba grąžinti visus pinigus.** Kai trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, trūkumas pasikartoja arba yra rimtas. Jei trūkumas nedidelis, galite prašyti sumažinti kainą, bet ne grąžinti visus pinigus.
-- **Kada gausite pinigus.** Per 14 dienų nuo prašymo, per Google Play, be jokių mokesčių.
-- **Ko galiu paprašyti jūsų.** Kad rasčiau priežastį, galiu paprašyti, pavyzdžiui, telefono modelio ir Android versijos arba ką nors išbandyti telefone. Prašau tik to, kas būtina ir jums paprasčiausia. Be šios pagalbos, taip pat jei telefonas neatitinka 4 skyriaus reikalavimų, trūkumą turite įrodyti jūs.
+- **Kada grąžinsiu pinigus.** Jei trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, jis pasikartoja arba yra rimtas, jums paprašius grąžinsiu visus pinigus. Programėlė toliau veiks kaip nemokama versija. Kitos teisės, kurias suteikia įstatymas, jums lieka.
+- **Per kiek laiko.** Pinigus grąžinsiu per Google Play ne vėliau kaip per 14 dienų nuo tos dienos, kai gausiu jūsų prašymą. Mokesčio už tai neimu. Kada pinigai jus pasieks, priklauso ir nuo to, kaip mokėjote.
+- **Ko reikės iš jūsų.** Kad rasčiau priežastį, reikės telefono modelio ir Android versijos. Jei to neužteks, paprašysiu ką nors išbandyti telefone. Prašysiu tik to, kas būtina ir jums paprasčiausia. Be šios pagalbos, taip pat jei telefonas neatitinka 4 skyriaus reikalavimų, trūkumą turėsite įrodyti jūs.
 
 ---
 
 ## 9. Atnaujinimai
 
-Ne trumpiau kaip **2 metus** nuo jūsų pirkimo leidžiu atnaujinimus, kad programėlė būtų saugi ir veiktų su Android ir Google Drive. Juos gaunate nemokamai per Google Play. Ten pat parašyta, kas naujo.
+Ne trumpiau kaip **2 metus** nuo pirkimo per Google Play nemokamai gausite atnaujinimus, kurių reikia, kad pilna versija veiktų ir būtų saugi.
 
-Jei nuspręsiu programėlės nebesiūlyti, prieš 3 mėnesius apie tai parašysiu programėlėje ir šiame puslapyje. 8 skyriuje nurodytos teisės jums lieka.
+Jei nuspręsiu programėlės nebesiūlyti, iš anksto apie tai pranešiu programėlėje.
 
 ---
 
@@ -125,7 +125,7 @@ Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs.
 - **Prieš patvirtindami perkėlimą į šiukšlinę ir prieš ją ištuštindami** patikrinkite, ar viskas, ko reikia, yra jūsų Google Drive.
 - Į kairę braukti failai į Google Drive neįkeliami.
 - Šiukšlinėje failai laikomi ribotą laiką, kurį nustato Android. Kol jis nepasibaigė, failus galite atkurti, pavyzdžiui, telefono galerijoje. Vėliau Android juos ištrina visam laikui.
-- Kiekvieną įkeltą failą programėlė palygina su originalu. Jei jie nesutampa, ji pašalina blogą kopiją iš Google Drive, o originalas lieka telefone ir jį galite įkelti dar kartą.
+- Jei įkelta kopija nesutampa su failu telefone arba to patikrinti nepavyksta, programėlė failo perkelti į šiukšlinę nesiūlo ir jis lieka telefone. Nesutampančią kopiją programėlė bando pašalinti iš Google Drive, o failą galite įkelti dar kartą.
 
 ---
 
@@ -133,7 +133,7 @@ Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs.
 
 - Saugokite savo Google paskyrą.
 - Naudokite programėlę tik nuotraukoms ir vaizdo įrašams, kuriuos turite teisę laikyti.
-- Neardykite programėlės kodo, jos nekeiskite ir neplatinkite, nebent tai leidžia įstatymas.
+- Nekopijuokite, nekeiskite ir neplatinkite programėlės, nebent tai leidžia įstatymas.
 
 ---
 
@@ -173,7 +173,9 @@ Jei nesusitarsime, per 1 metus nuo kreipimosi į mane galite kreiptis į Valstyb
 
 ## Priedas. Oficialus tekstas apie atsisakymą
 
-Šio priedo tekstą nustato teisės aktai, todėl jo žodžių keisti negaliu. Kada ši teisė jums lieka, parašyta 6 skyriuje.
+**Šis tekstas jums aktualus tik tada, kai turite teisę atsisakyti pirkimo.** Perkant per Google Play jos paprastai nebelieka – žr. 6 skyrių.
+
+Žemiau esantis tekstas ir forma yra oficialūs, jų žodžius nustato teisės aktai. Todėl juose minimi ir dalykai, kurių perkant programėlėje nebūna, pavyzdžiui, pristatymas. Formos pildyti nebūtina, užtenka man parašyti.
 
 ### Informacija apie teisę atsisakyti sutarties
 

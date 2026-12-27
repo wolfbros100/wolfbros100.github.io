@@ -85,7 +85,7 @@ You can stop using the app at any time. The full version stays with your Google 
 
 **When you buy in Google Play, usually not.** Google Play states that when you buy digital content, you agree to get it immediately and acknowledge that you therefore lose the right to withdraw from the contract within 14 days.
 
-**You keep this right** if that agreement or acknowledgement was not obtained from you, or was not confirmed to you, for example by email. In that case, write to me within 14 days of the purchase; you do not have to give a reason. I will refund you within 14 days, and the app will go on working as the free version. The official text about this right and the form are in the annex.
+**You keep this right** if that agreement or acknowledgement was not obtained from you, or was not confirmed to you, for example by email. In that case, write to me within 14 days of the purchase that you did not get this confirmation, and give the Google Play order number. I will refund you within 14 days of receiving your message, and the app will go on working as the free version. The official text about this right and the withdrawal form are [at the end of this page](#annex-official-text-about-withdrawal).
 
 ---
 
@@ -101,20 +101,20 @@ Refunds are made through Google Play, usually to the payment method you used. If
 
 If you are a consumer in the European Economic Area, the law gives you a guarantee for digital content.
 
-- **How to contact me.** Write by email (section 1) and give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
-- **How long I am responsible.** In Lithuania, **2 years** from the purchase; in other countries, for as long as their law says, but not less than 2 years. I am responsible for a defect that already existed when you bought. If the defect appears within the first year, it is up to me to prove that the full version worked.
+- **How to contact me.** Write by email (section 1) what does not work and when it happens. Give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
+- **How long the guarantee lasts.** **2 years** from the day of purchase, or longer if the law of the country where you live says so. If you find during this time that the full version does not work as described, write to me. The guarantee covers defects that already existed when you bought. If the defect appears within the first year, it is up to me to prove that it was not there when you bought.
 - **What you can ask for.** First, that I fix the defect free of charge and within a reasonable time.
-- **When you can ask for a lower price or all your money back.** When the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious. If the defect is minor, you can ask for a lower price but not for all your money back.
-- **When you get the money.** Within 14 days of your request, through Google Play, free of any charge.
-- **What I may ask of you.** To find the cause, I may ask, for example, for your phone model and Android version, or to try something on your phone. I ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it is up to you to prove the defect.
+- **When I give your money back.** If the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious, I will refund the full price when you ask. The app will go on working as the free version. You keep all other rights the law gives you.
+- **How soon.** I will make the refund through Google Play no later than 14 days after I receive your request. I do not charge for it. When the money reaches you also depends on how you paid.
+- **What I will need from you.** To find the cause, I will need your phone model and Android version. If that is not enough, I will ask you to try something on your phone. I will ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it will be up to you to prove the defect.
 
 ---
 
 ## 9. Updates
 
-For at least **2 years** from your purchase I release updates that keep the app secure and working with Android and Google Drive. You get them free of charge through Google Play, which also shows what is new.
+For at least **2 years** from your purchase you will get, free of charge through Google Play, the updates needed to keep the full version working and secure.
 
-If I decide to stop offering the app, I will say so in the app and on this page 3 months before. You keep your rights under section 8.
+If I decide to stop offering the app, I will tell you in the app in advance.
 
 ---
 
@@ -125,7 +125,7 @@ You decide which files to move to the trash or delete.
 - **Before you confirm a move to the trash and before you empty the trash**, check that everything you need is in your Google Drive.
 - Files you swipe left are not uploaded to Google Drive.
 - Files stay in the trash for a limited time set by Android. Until it ends, you can restore them, for example in your phone's gallery. After that, Android deletes them for good.
-- The app compares every uploaded file with the original. If they do not match, it removes the bad copy from Google Drive; the original stays on your phone and you can upload it again.
+- If the uploaded copy does not match the file on your phone, or this cannot be checked, the app does not offer to move the file to the trash and it stays on your phone. The app tries to remove a copy that does not match from Google Drive, and you can upload the file again.
 
 ---
 
@@ -133,7 +133,7 @@ You decide which files to move to the trash or delete.
 
 - Keep your Google account safe.
 - Use the app only for photos and videos you have the right to keep.
-- Do not take the app's code apart, change the app or distribute it, unless the law allows it.
+- Do not copy, change or distribute the app, unless the law allows it.
 
 ---
 
@@ -173,7 +173,9 @@ Lithuanian law applies to these Terms. If you are a consumer, you also keep all 
 
 ## Annex. Official text about withdrawal
 
-The text of this annex is set by law, so I cannot change its wording. Section 6 says when you have this right.
+**This text matters to you only if you have the right to cancel the purchase.** When you buy in Google Play, you usually no longer have it – see section 6.
+
+The text and the form below are official, and their wording is set by law. That is why they also mention things that do not happen when you buy in an app, such as delivery. You do not have to fill in the form; writing to me is enough.
 
 ### Information about the right of withdrawal
 
