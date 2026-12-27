@@ -8,7 +8,7 @@ permalink: /swipe2cloud/privacy/
 - **Version:** 1.2
 - **Lietuviškai:** [Privatumo politika](/swipe2cloud/privacy/lt/). For people in Lithuania, the Lithuanian version applies.
 
-Swipe2Cloud is made by [FIRST NAME SURNAME] (Wolf Bros), [ADDRESS], wolfbros.100@gmail.com. I am responsible for the personal data I receive from you.
+Swipe2Cloud is made by [FIRST NAME SURNAME] (Wolf Bros on Google Play), [ADDRESS], wolfbros.100@gmail.com. I am responsible for the personal data I receive from you.
 
 ---
 

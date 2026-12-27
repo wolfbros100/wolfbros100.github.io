@@ -12,7 +12,7 @@ permalink: /swipe2cloud/terms/
 
 ## 1. The seller
 
-Swipe2Cloud is made and sold by **[FIRST NAME SURNAME]**. I work in Lithuania under an individual activity certificate and trade as **Wolf Bros**.
+Swipe2Cloud is made and sold by **[FIRST NAME SURNAME]**. I work in Lithuania under an individual activity certificate. On Google Play you will find me as **Wolf Bros**.
 
 - Address: [ADDRESS]
 - Email: wolfbros.100@gmail.com (the fastest way to reach me)

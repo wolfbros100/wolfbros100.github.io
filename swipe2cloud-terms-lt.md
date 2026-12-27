@@ -12,7 +12,7 @@ permalink: /swipe2cloud/terms/lt/
 
 ## 1. Pardavėjas
 
-Swipe2Cloud kuria ir parduoda **[VARDAS PAVARDĖ]**. Dirbu Lietuvoje pagal individualios veiklos pažymą, prekybinis pavadinimas – **Wolf Bros**.
+Swipe2Cloud kuria ir parduoda **[VARDAS PAVARDĖ]**. Dirbu Lietuvoje pagal individualios veiklos pažymą. Google Play mane rasite kaip **Wolf Bros**.
 
 - Adresas: [ADRESAS]
 - El. paštas: wolfbros.100@gmail.com (taip atsakau greičiausiai)
