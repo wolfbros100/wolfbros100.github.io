@@ -106,7 +106,7 @@ If you are a consumer in the European Economic Area, the law gives you a guarant
 - **What you can ask for.** First, that I fix the defect free of charge and within a reasonable time.
 - **When I give your money back.** If the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious, I will refund the full price when you ask. The app will go on working as the free version. You keep all other rights the law gives you.
 - **How soon.** I will make the refund through Google Play no later than 14 days after I receive your request. I do not charge for it. When the money reaches you also depends on how you paid.
-- **What I may ask of you.** To find the cause, I may ask, for example, for your phone model and Android version, or to try something on your phone. I ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it is up to you to prove the defect.
+- **What I will need from you.** To find the cause, I will need your phone model and Android version. If that is not enough, I will ask you to try something on your phone. I will ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it will be up to you to prove the defect.
 
 ---
 
