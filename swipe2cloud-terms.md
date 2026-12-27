@@ -173,7 +173,9 @@ Lithuanian law applies to these Terms. If you are a consumer, you also keep all 
 
 ## Annex. Official text about withdrawal
 
-The text of this annex is set by law, so I cannot change its wording. Section 6 says when you have this right.
+**This text matters to you only if you have the right to cancel the purchase.** When you buy in Google Play, you usually no longer have it – see section 6.
+
+The text and the form below are official, and their wording is set by law. That is why they also mention things that do not happen when you buy in an app, such as delivery. You do not have to fill in the form; writing to me is enough.
 
 ### Information about the right of withdrawal
 

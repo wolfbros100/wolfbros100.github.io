@@ -173,7 +173,9 @@ Jei nesusitarsime, per 1 metus nuo kreipimosi į mane galite kreiptis į Valstyb
 
 ## Priedas. Oficialus tekstas apie atsisakymą
 
-Šio priedo tekstą nustato teisės aktai, todėl jo žodžių keisti negaliu. Kada ši teisė jums lieka, parašyta 6 skyriuje.
+**Šis tekstas jums aktualus tik tada, kai turite teisę atsisakyti pirkimo.** Perkant per Google Play jos paprastai nebelieka – žr. 6 skyrių.
+
+Žemiau esantis tekstas ir forma yra oficialūs, jų žodžius nustato teisės aktai. Todėl juose minimi ir dalykai, kurių perkant programėlėje nebūna, pavyzdžiui, pristatymas. Formos pildyti nebūtina, užtenka man parašyti.
 
 ### Informacija apie teisę atsisakyti sutarties
 
