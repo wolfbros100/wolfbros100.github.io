@@ -133,7 +133,7 @@ You decide which files to move to the trash or delete.
 
 - Keep your Google account safe.
 - Use the app only for photos and videos you have the right to keep.
-- Do not take the app's code apart, change the app or distribute it, unless the law allows it.
+- Do not copy, change or distribute the app, unless the law allows it.
 
 ---
 

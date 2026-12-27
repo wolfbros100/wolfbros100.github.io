@@ -133,7 +133,7 @@ Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs.
 
 - Saugokite savo Google paskyrą.
 - Naudokite programėlę tik nuotraukoms ir vaizdo įrašams, kuriuos turite teisę laikyti.
-- Neardykite programėlės kodo, jos nekeiskite ir neplatinkite, nebent tai leidžia įstatymas.
+- Nekopijuokite, nekeiskite ir neplatinkite programėlės, nebent tai leidžia įstatymas.
 
 ---
 
