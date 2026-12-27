@@ -104,8 +104,8 @@ If you are a consumer in the European Economic Area, the law gives you a guarant
 - **How to contact me.** Write by email (section 1) and give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
 - **How long the guarantee lasts.** **2 years** from the day of purchase, or longer if the law of the country where you live says so. If you find during this time that the full version does not work as described, write to me. The guarantee covers defects that already existed when you bought. If the defect appears within the first year, it is up to me to prove that it was not there when you bought.
 - **What you can ask for.** First, that I fix the defect free of charge and within a reasonable time.
-- **When you can ask for a lower price or all your money back.** When the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious. If the defect is minor, you can ask for a lower price but not for all your money back.
-- **When you get the money.** Within 14 days of the day I receive your request for a refund or a lower price. It is paid through Google Play, free of any charge.
+- **When I give your money back.** If the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious, I will refund the full price when you ask. The app will go on working as the free version. You keep all other rights the law gives you.
+- **How soon.** Within 14 days of the day I receive your request for a refund. It is paid through Google Play, free of any charge.
 - **What I may ask of you.** To find the cause, I may ask, for example, for your phone model and Android version, or to try something on your phone. I ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it is up to you to prove the defect.
 
 ---

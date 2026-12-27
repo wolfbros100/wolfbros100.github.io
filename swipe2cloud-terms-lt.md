@@ -104,8 +104,8 @@ Jei esate vartotojas Europos ekonominėje erdvėje, įstatymas jums suteikia gar
 - **Kaip kreiptis.** Parašykite el. paštu (1 skyrius) ir nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
 - **Kiek laiko galioja garantija.** **2 metus** nuo pirkimo dienos arba ilgiau, jei taip numato šalies, kurioje gyvenate, įstatymai. Jei per šį laiką paaiškėja, kad pilna versija neveikia taip, kaip aprašyta, parašykite man. Garantija taikoma trūkumams, kurie jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad perkant jo nebuvo, turiu aš.
 - **Ko galite prašyti.** Pirmiausia – kad trūkumą nemokamai ir per protingą laiką ištaisyčiau.
-- **Kada galite prašyti sumažinti kainą arba grąžinti visus pinigus.** Kai trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, trūkumas pasikartoja arba yra rimtas. Jei trūkumas nedidelis, galite prašyti sumažinti kainą, bet ne grąžinti visus pinigus.
-- **Kada gausite pinigus.** Per 14 dienų nuo tos dienos, kai gausiu jūsų prašymą grąžinti pinigus ar sumažinti kainą. Pinigai grąžinami per Google Play, be jokių mokesčių.
+- **Kada grąžinsiu pinigus.** Jei trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, jis pasikartoja arba yra rimtas, jums paprašius grąžinsiu visus pinigus. Programėlė toliau veiks kaip nemokama versija. Kitos teisės, kurias suteikia įstatymas, jums lieka.
+- **Per kiek laiko.** Per 14 dienų nuo tos dienos, kai gausiu jūsų prašymą grąžinti pinigus. Pinigai grąžinami per Google Play, be jokių mokesčių.
 - **Ko galiu paprašyti jūsų.** Kad rasčiau priežastį, galiu paprašyti, pavyzdžiui, telefono modelio ir Android versijos arba ką nors išbandyti telefone. Prašau tik to, kas būtina ir jums paprasčiausia. Be šios pagalbos, taip pat jei telefonas neatitinka 4 skyriaus reikalavimų, trūkumą turite įrodyti jūs.
 
 ---
