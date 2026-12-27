@@ -67,7 +67,7 @@ Before you buy, check that your phone is suitable.
 
 ## 5. Free version and full version
 
-**Free version.** In 24 hours you can upload to Google Drive and move to the trash **25 files in total**. The time starts with the first file. A file counts only once it is uploaded (or was already in Google Drive) or moved to the trash. The app shows how many are left.
+**Free version.** In 24 hours you can upload to Google Drive and move to the trash **25 files in total**. The time starts with the first file. A file counts only once it is uploaded (or was already in Google Drive) or moved to the trash. The app shows how many are left. The limit of the free version may change.
 
 **Full version.** This limit is gone. Everything else works the same.
 
@@ -75,8 +75,6 @@ Before you buy, check that your phone is suitable.
 - **Payment:** Google Play handles it. I never see your card or bank details.
 - **Another phone:** the full version belongs to the Google account you bought it with. When you install the app again or on another phone, it is restored if Google Play uses the same account.
 - **How long it lasts:** for as long as I offer the app and it works (sections 9 and 13). Updates do not take the full version away.
-
-I may change the limit of the free version only for a valid reason, for example if keeping the app running becomes more expensive. Section 15 says how you will find out. It does not affect the full version.
 
 ---
 

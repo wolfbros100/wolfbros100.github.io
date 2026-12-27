@@ -67,7 +67,7 @@ Prieš pirkdami patikrinkite, ar jūsų telefonas tinka.
 
 ## 5. Nemokama ir pilna versija
 
-**Nemokama versija.** Per 24 valandas galite įkelti į Google Drive ir perkelti į šiukšlinę **iš viso 25 failus**. Laikas skaičiuojamas nuo pirmo failo. Failas įskaičiuojamas tik tada, kai jis įkeltas (arba Google Drive jau buvo) ar perkeltas į šiukšlinę. Kiek liko, rodo programėlė.
+**Nemokama versija.** Per 24 valandas galite įkelti į Google Drive ir perkelti į šiukšlinę **iš viso 25 failus**. Laikas skaičiuojamas nuo pirmo failo. Failas įskaičiuojamas tik tada, kai jis įkeltas (arba Google Drive jau buvo) ar perkeltas į šiukšlinę. Kiek liko, rodo programėlė. Nemokamos versijos riba gali keistis.
 
 **Pilna versija.** Šios ribos nebėra. Visa kita veikia taip pat.
 
@@ -75,8 +75,6 @@ Prieš pirkdami patikrinkite, ar jūsų telefonas tinka.
 - **Mokėjimas:** jį tvarko Google Play. Jūsų kortelės ar banko duomenų aš nematau.
 - **Kitas telefonas:** pilna versija priklauso Google paskyrai, kuria pirkote. Įdiegus programėlę iš naujo arba kitame telefone, ji atkuriama, jei Google Play prisijungta ta pačia paskyra.
 - **Kiek laiko galioja:** tol, kol siūlau programėlę ir ji veikia (9 ir 13 skyriai). Atnaujinimai pilnos versijos neatima.
-
-Nemokamos versijos ribą galiu pakeisti tik dėl svarbios priežasties, pavyzdžiui, jei pabrangtų programėlės palaikymas. Kaip apie tai sužinosite, parašyta 15 skyriuje. Pilnai versijai tai įtakos neturi.
 
 ---
 
