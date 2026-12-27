@@ -125,7 +125,7 @@ Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs.
 - **Prieš patvirtindami perkėlimą į šiukšlinę ir prieš ją ištuštindami** patikrinkite, ar viskas, ko reikia, yra jūsų Google Drive.
 - Į kairę braukti failai į Google Drive neįkeliami.
 - Šiukšlinėje failai laikomi ribotą laiką, kurį nustato Android. Kol jis nepasibaigė, failus galite atkurti, pavyzdžiui, telefono galerijoje. Vėliau Android juos ištrina visam laikui.
-- Kiekvieną įkeltą failą programėlė palygina su originalu. Jei jie nesutampa, ji pašalina blogą kopiją iš Google Drive, o originalas lieka telefone ir jį galite įkelti dar kartą.
+- Jei įkelta kopija nesutampa su failu telefone arba to patikrinti nepavyksta, programėlė failo perkelti į šiukšlinę nesiūlo ir jis lieka telefone. Nesutampančią kopiją programėlė bando pašalinti iš Google Drive, o failą galite įkelti dar kartą.
 
 ---
 

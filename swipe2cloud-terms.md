@@ -125,7 +125,7 @@ You decide which files to move to the trash or delete.
 - **Before you confirm a move to the trash and before you empty the trash**, check that everything you need is in your Google Drive.
 - Files you swipe left are not uploaded to Google Drive.
 - Files stay in the trash for a limited time set by Android. Until it ends, you can restore them, for example in your phone's gallery. After that, Android deletes them for good.
-- The app compares every uploaded file with the original. If they do not match, it removes the bad copy from Google Drive; the original stays on your phone and you can upload it again.
+- If the uploaded copy does not match the file on your phone, or this cannot be checked, the app does not offer to move the file to the trash and it stays on your phone. The app tries to remove a copy that does not match from Google Drive, and you can upload the file again.
 
 ---
 
