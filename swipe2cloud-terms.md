@@ -45,9 +45,10 @@ The [Privacy Policy](/swipe2cloud/privacy/) explains how your data is handled.
 
 ## 3. What the app does
 
-- **You swipe right:** the photo or video is uploaded to the Google Drive folder you chose.
-- **You swipe left:** the file is marked to go to your phone's trash. It is not uploaded.
-- **When you finish:** the app offers to move the sorted files to your phone's trash. You confirm each move yourself in an Android window. The app offers uploaded files only after checking that they are already in your Google Drive.
+- **You swipe right:** the photo or video is marked to be uploaded to the Google Drive folder you chose.
+- **You swipe left:** the file is marked to go to your phone's trash. It is not uploaded to Google Drive.
+- **When you have sorted:** you tap "Start", and the app uploads the marked files to Google Drive.
+- **When the upload is done:** the app offers to move to your phone's trash the files you swiped left, and also the files it has just uploaded to Google Drive. The app offers an uploaded file only after checking that the copy in Google Drive matches the file on your phone. If you agree, your phone asks once more whether to move them. Nothing is moved without your confirmation.
 - **At one time** you can sort up to 500 files.
 
 Your photos and videos go straight from your phone to your Google Drive. I never receive or see them, and I get no rights to them. In Google Drive, the app sees only the folders it created and the files it uploaded.
