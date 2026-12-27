@@ -112,9 +112,9 @@ Jei esate vartotojas Europos ekonominėje erdvėje, įstatymas jums suteikia gar
 
 ## 9. Atnaujinimai
 
-Ne trumpiau kaip **2 metus** nuo jūsų pirkimo leidžiu atnaujinimus, kad programėlė būtų saugi ir veiktų su Android ir Google Drive. Juos gaunate nemokamai per Google Play. Ten pat parašyta, kas naujo.
+Ne trumpiau kaip **2 metus** nuo pirkimo per Google Play nemokamai gausite atnaujinimus, kurių reikia, kad pilna versija veiktų ir būtų saugi.
 
-Jei nuspręsiu programėlės nebesiūlyti, prieš 3 mėnesius apie tai parašysiu programėlėje ir šiame puslapyje. 8 skyriuje nurodytos teisės jums lieka.
+Jei nuspręsiu programėlės nebesiūlyti, iš anksto apie tai pranešiu programėlėje.
 
 ---
 

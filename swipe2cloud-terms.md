@@ -112,9 +112,9 @@ If you are a consumer in the European Economic Area, the law gives you a guarant
 
 ## 9. Updates
 
-For at least **2 years** from your purchase I release updates that keep the app secure and working with Android and Google Drive. You get them free of charge through Google Play, which also shows what is new.
+For at least **2 years** from your purchase you will get, free of charge through Google Play, the updates needed to keep the full version working and secure.
 
-If I decide to stop offering the app, I will say so in the app and on this page 3 months before. You keep your rights under section 8.
+If I decide to stop offering the app, I will tell you in the app in advance.
 
 ---
 
