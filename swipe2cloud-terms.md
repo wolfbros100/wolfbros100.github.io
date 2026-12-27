@@ -105,7 +105,7 @@ If you are a consumer in the European Economic Area, the law gives you a guarant
 - **How long the guarantee lasts.** **2 years** from the day of purchase, or longer if the law of the country where you live says so. If you find during this time that the full version does not work as described, write to me. The guarantee covers defects that already existed when you bought. If the defect appears within the first year, it is up to me to prove that it was not there when you bought.
 - **What you can ask for.** First, that I fix the defect free of charge and within a reasonable time.
 - **When I give your money back.** If the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious, I will refund the full price when you ask. The app will go on working as the free version. You keep all other rights the law gives you.
-- **How soon.** I will make the refund through Google Play no later than 14 days after I receive your request. I do not charge for it. When you see the money in your account also depends on your bank or mobile operator.
+- **How soon.** I will make the refund through Google Play no later than 14 days after I receive your request. I do not charge for it. When the money reaches you also depends on how you paid.
 - **What I may ask of you.** To find the cause, I may ask, for example, for your phone model and Android version, or to try something on your phone. I ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it is up to you to prove the defect.
 
 ---
