@@ -76,7 +76,7 @@ Prieš pirkdami patikrinkite, ar jūsų telefonas tinka.
 - **Kitas telefonas:** pilna versija priklauso Google paskyrai, kuria pirkote. Įdiegus programėlę iš naujo arba kitame telefone, ji atkuriama, jei Google Play prisijungta ta pačia paskyra.
 - **Kiek laiko galioja:** tol, kol siūlau programėlę ir ji veikia (9 ir 13 skyriai). Atnaujinimai pilnos versijos neatima.
 
-Nemokamos versijos ribą galiu pakeisti tik dėl svarbios priežasties, pavyzdžiui, jei pabrangtų programėlės palaikymas. Apie tai čia paskelbsiu prieš 30 dienų. Pilnai versijai tai įtakos neturi.
+Nemokamos versijos ribą galiu pakeisti tik dėl svarbios priežasties, pavyzdžiui, jei pabrangtų programėlės palaikymas. Kaip apie tai sužinosite, parašyta 15 skyriuje. Pilnai versijai tai įtakos neturi.
 
 ---
 
@@ -118,7 +118,7 @@ Ne trumpiau kaip **2 metus** nuo jūsų pirkimo leidžiu atnaujinimus, kad progr
 
 Jei pranešiu, kad atnaujinimas būtinas ir kas bus jo neįdiegus, įdiekite jį per protingą laiką. Už trūkumą, kuris atsirado tik todėl, kad jo neįdiegėte, neatsakau, nebent suklaidino mano nurodymai.
 
-Jei nuspręsčiau programėlės nebesiūlyti, apie tai pranešiu programėlėje ir čia prieš 3 mėnesius. Jūsų teisės pagal 8 skyrių išlieka.
+Jei nuspręsčiau programėlės nebesiūlyti, apie tai pranešiu programėlėje ir šiame puslapyje prieš 3 mėnesius. Jūsų teisės pagal 8 skyrių išlieka.
 
 ---
 
@@ -163,9 +163,9 @@ Kuriuos failus perkelti į šiukšlinę ar ištrinti, sprendžiate jūs. Prieš 
 
 Sąlygas galiu keisti tik dėl svarbios priežasties: pasikeitus įstatymams, Google ar Android reikalavimams, programėlės funkcijoms, dėl saugumo arba kad tekstas būtų aiškesnis.
 
-- Naujas sąlygas ir trumpą pakeitimų sąrašą čia paskelbsiu prieš 30 dienų. Kai jos įsigalios, programėlė parodys, kas pasikeitė, ir paprašys sutikti.
+- Naujas sąlygas paskelbsiu šiame puslapyje, o atnaujinta programėlė parodys, kas pasikeitė, ir paprašys sutikti.
 - Jei nesutinkate, galite programėle nebesinaudoti.
-- Nupirktos pilnos versijos pakeitimai neatima. Jei dėl programėlės pakeitimo pilna versija jums taptų pastebimai blogesnė, pranešiu iš anksto. Tada per 30 dienų galėsite nutraukti sutartį ir atgauti pinigus, nebent leisiu toliau naudotis nepakeista versija.
+- Nupirktos pilnos versijos pakeitimai neatima. Jei dėl programėlės pakeitimo pilna versija jums taptų pastebimai blogesnė, iš anksto pranešiu programėlėje ir šiame puslapyje. Tada per 30 dienų galėsite nutraukti sutartį ir atgauti pinigus, nebent leisiu toliau naudotis nepakeista versija.
 
 ---
 

@@ -76,7 +76,7 @@ Before you buy, check that your phone is suitable.
 - **Another phone:** the full version belongs to the Google account you bought it with. When you install the app again or on another phone, it is restored if Google Play uses the same account.
 - **How long it lasts:** for as long as I offer the app and it works (sections 9 and 13). Updates do not take the full version away.
 
-I may change the limit of the free version only for a valid reason, for example if keeping the app running becomes more expensive. I will announce it here 30 days before. It does not affect the full version.
+I may change the limit of the free version only for a valid reason, for example if keeping the app running becomes more expensive. Section 15 says how you will find out. It does not affect the full version.
 
 ---
 
@@ -118,7 +118,7 @@ For at least **2 years** from your purchase I release updates that keep the app 
 
 If I tell you that an update is necessary and what happens without it, install it within a reasonable time. I am not responsible for a defect that exists only because you did not install it, unless my instructions misled you.
 
-If I decide to stop offering the app, I will say so in the app and here 3 months before. Your rights under section 8 remain.
+If I decide to stop offering the app, I will say so in the app and on this page 3 months before. Your rights under section 8 remain.
 
 ---
 
@@ -163,9 +163,9 @@ You decide which files to move to the trash or delete. Before you do, make the c
 
 I may change these Terms only for a valid reason: a change in the law, in Google's or Android's requirements or in the app's features, for security, or to make the text clearer.
 
-- I will publish the new Terms and a short list of changes here 30 days before. When they take effect, the app will show what changed and ask you to agree.
+- I will publish the new Terms on this page, and the updated app will show what changed and ask you to agree.
 - If you do not agree, you can stop using the app.
-- Changes do not take away a full version you bought. If a change to the app makes the full version noticeably worse for you, I will tell you in advance. You can then end the contract within 30 days and get your money back, unless I let you go on using the unchanged version.
+- Changes do not take away a full version you bought. If a change to the app makes the full version noticeably worse for you, I will tell you in advance in the app and on this page. You can then end the contract within 30 days and get your money back, unless I let you go on using the unchanged version.
 
 ---
 
