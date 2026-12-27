@@ -45,9 +45,10 @@ Kaip tvarkomi jūsų duomenys, parašyta [privatumo politikoje](/swipe2cloud/pri
 
 ## 3. Ką daro programėlė
 
-- **Braukiate į dešinę:** nuotrauka ar vaizdo įrašas įkeliamas į jūsų pasirinktą Google Drive aplanką.
+- **Braukiate į dešinę:** nuotrauka ar vaizdo įrašas pažymimas įkelti į jūsų pasirinktą Google Drive aplanką.
 - **Braukiate į kairę:** failas pažymimas perkelti į telefono šiukšlinę. Į Google Drive jis neįkeliamas.
-- **Kai baigiate:** programėlė pasiūlo perkelti surūšiuotus failus į telefono šiukšlinę. Kiekvieną perkėlimą patvirtinate patys Android lange. Įkeltus failus ji siūlo perkelti tik patikrinusi, kad jie jau yra jūsų Google Drive.
+- **Kai surūšiuojate:** paspaudžiate „Start“, ir programėlė įkelia pažymėtus failus į Google Drive.
+- **Kai įkėlimas baigtas:** programėlė pasiūlo perkelti į telefono šiukšlinę failus, kuriuos braukėte į kairę, ir įkeltus failus, kai patikrina, kad jie jau yra jūsų Google Drive. Jei sutinkate, telefonas dar kartą paklausia, ar tikrai perkelti. Be jūsų patvirtinimo niekas neperkeliama.
 - **Vienu kartu** galite surūšiuoti iki 500 failų.
 
 Jūsų nuotraukos ir vaizdo įrašai keliauja tiesiai iš telefono į jūsų Google Drive. Aš jų negaunu ir nematau. Jokių teisių į juos neįgyju. Google Drive programėlė mato tik savo sukurtus aplankus ir savo įkeltus failus.
