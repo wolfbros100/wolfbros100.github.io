@@ -92,7 +92,7 @@ You can stop using the app at any time. The full version stays with your Google 
 
 I refund a purchase when the law requires it. This includes when you have the right to cancel it (section 6), and when the full version does not work as described and you have the right to your money back (section 8). Google Play may also refund a purchase under its own rules.
 
-Refunds are made through Google Play, usually to the payment method you used. If you paid with cash, a bank transfer or a code, Google Play may return the money to your Google Play balance. If that does not suit you, write to me.
+Refunds are made through Google Play, usually to the payment method you used. If you paid Google Play with cash, a bank transfer or a code, Google may return the money to your Google Play balance. If that does not suit you, write to me.
 
 ---
 
