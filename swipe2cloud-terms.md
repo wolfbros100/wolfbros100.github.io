@@ -85,7 +85,7 @@ You can stop using the app at any time. The full version stays with your Google 
 
 **When you buy in Google Play, usually not.** Google Play states that when you buy digital content, you agree to get it immediately and acknowledge that you therefore lose the right to withdraw from the contract within 14 days.
 
-**You keep this right** if that agreement or acknowledgement was not obtained from you, or was not confirmed to you, for example by email. In that case, write to me within 14 days of the purchase and give the Google Play order number so that I can find it. I will refund you within 14 days of receiving your message, and the app will go on working as the free version. The official text about this right and the withdrawal form are [at the end of this page](#annex-official-text-about-withdrawal).
+**You keep this right** if that agreement or acknowledgement was not obtained from you, or was not confirmed to you, for example by email. In that case, write to me within 14 days of the purchase that you did not get this confirmation, and give the Google Play order number. I will refund you within 14 days of receiving your message, and the app will go on working as the free version. The official text about this right and the withdrawal form are [at the end of this page](#annex-official-text-about-withdrawal).
 
 ---
 
