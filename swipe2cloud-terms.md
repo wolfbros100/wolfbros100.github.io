@@ -101,7 +101,7 @@ Refunds are made through Google Play, usually to the payment method you used. If
 
 If you are a consumer in the European Economic Area, the law gives you a guarantee for digital content.
 
-- **How to contact me.** Write by email (section 1) and give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
+- **How to contact me.** Write by email (section 1) what does not work and when it happens. Give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
 - **How long the guarantee lasts.** **2 years** from the day of purchase, or longer if the law of the country where you live says so. If you find during this time that the full version does not work as described, write to me. The guarantee covers defects that already existed when you bought. If the defect appears within the first year, it is up to me to prove that it was not there when you bought.
 - **What you can ask for.** First, that I fix the defect free of charge and within a reasonable time.
 - **When I give your money back.** If the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious, I will refund the full price when you ask. The app will go on working as the free version. You keep all other rights the law gives you.
