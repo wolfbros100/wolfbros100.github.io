@@ -102,7 +102,7 @@ Pinigai grąžinami per Google Play, paprastai tuo pačiu būdu, kuriuo mokėjot
 Jei esate vartotojas Europos ekonominėje erdvėje, įstatymas jums suteikia garantiją skaitmeniniam turiniui.
 
 - **Kaip kreiptis.** Parašykite el. paštu (1 skyrius) ir nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
-- **Kiek laiko galioja garantija.** Lietuvoje – **2 metus** nuo pirkimo dienos. Kitose šalyse ji gali būti ilgesnė, bet ne trumpesnė. Jei per šį laiką paaiškėja, kad pilna versija neveikia taip, kaip aprašyta, parašykite man. Garantija taikoma trūkumams, kurie jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad perkant jo nebuvo, turiu aš.
+- **Kiek laiko galioja garantija.** **2 metus** nuo pirkimo dienos arba ilgiau, jei taip numato šalies, kurioje gyvenate, įstatymai. Jei per šį laiką paaiškėja, kad pilna versija neveikia taip, kaip aprašyta, parašykite man. Garantija taikoma trūkumams, kurie jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad perkant jo nebuvo, turiu aš.
 - **Ko galite prašyti.** Pirmiausia – kad trūkumą nemokamai ir per protingą laiką ištaisyčiau.
 - **Kada galite prašyti sumažinti kainą arba grąžinti visus pinigus.** Kai trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, trūkumas pasikartoja arba yra rimtas. Jei trūkumas nedidelis, galite prašyti sumažinti kainą, bet ne grąžinti visus pinigus.
 - **Kada gausite pinigus.** Per 14 dienų nuo tos dienos, kai gausiu jūsų prašymą grąžinti pinigus ar sumažinti kainą. Pinigai grąžinami per Google Play, be jokių mokesčių.
