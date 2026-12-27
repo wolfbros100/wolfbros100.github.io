@@ -85,7 +85,7 @@ Programėle galite nustoti naudotis bet kada. Pilna versija lieka jūsų Google 
 
 **Perkant per Google Play – paprastai ne.** Google Play nurodo, kad pirkdami skaitmeninį turinį sutinkate jį gauti iš karto ir patvirtinate, kad dėl to netenkate teisės per 14 dienų atsisakyti sutarties.
 
-**Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man. Pinigus grąžinsiu per 14 dienų, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir atsisakymo forma yra [šio puslapio pabaigoje](#priedas-oficialus-tekstas-apie-atsisakymą).
+**Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man. Pinigus grąžinsiu per 14 dienų nuo tos dienos, kai gausiu jūsų laišką, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir atsisakymo forma yra [šio puslapio pabaigoje](#priedas-oficialus-tekstas-apie-atsisakymą).
 
 ---
 
@@ -102,10 +102,10 @@ Pinigai grąžinami per Google Play, paprastai tuo pačiu būdu, kuriuo mokėjot
 Jei esate vartotojas Europos ekonominėje erdvėje, įstatymas jums suteikia garantiją skaitmeniniam turiniui.
 
 - **Kaip kreiptis.** Parašykite el. paštu (1 skyrius) ir nurodykite Google Play užsakymo numerį (jis prasideda „GPA.“) arba Google paskyros, kuria pirkote, el. pašto adresą.
-- **Kiek laiko atsakau.** Lietuvoje – **2 metus** nuo pirkimo, kitose šalyse – tiek, kiek numato jų įstatymai, bet ne trumpiau kaip 2 metus. Atsakau už trūkumą, kuris jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad pilna versija veikė, turiu aš.
+- **Kiek laiko galioja garantija.** Lietuvoje – **2 metus** nuo pirkimo dienos. Kitose šalyse ji gali būti ilgesnė, bet ne trumpesnė. Jei per šį laiką paaiškėja, kad pilna versija neveikia taip, kaip aprašyta, parašykite man. Garantija taikoma trūkumams, kurie jau buvo jums perkant. Jei trūkumas paaiškėja per pirmus metus, įrodyti, kad perkant jo nebuvo, turiu aš.
 - **Ko galite prašyti.** Pirmiausia – kad trūkumą nemokamai ir per protingą laiką ištaisyčiau.
 - **Kada galite prašyti sumažinti kainą arba grąžinti visus pinigus.** Kai trūkumo ištaisyti neįmanoma, per protingą laiką jo neištaisau, atsisakau taisyti, trūkumas pasikartoja arba yra rimtas. Jei trūkumas nedidelis, galite prašyti sumažinti kainą, bet ne grąžinti visus pinigus.
-- **Kada gausite pinigus.** Per 14 dienų nuo prašymo, per Google Play, be jokių mokesčių.
+- **Kada gausite pinigus.** Per 14 dienų nuo tos dienos, kai gausiu jūsų prašymą grąžinti pinigus ar sumažinti kainą. Pinigai grąžinami per Google Play, be jokių mokesčių.
 - **Ko galiu paprašyti jūsų.** Kad rasčiau priežastį, galiu paprašyti, pavyzdžiui, telefono modelio ir Android versijos arba ką nors išbandyti telefone. Prašau tik to, kas būtina ir jums paprasčiausia. Be šios pagalbos, taip pat jei telefonas neatitinka 4 skyriaus reikalavimų, trūkumą turite įrodyti jūs.
 
 ---
