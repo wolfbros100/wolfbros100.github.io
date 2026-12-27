@@ -92,7 +92,7 @@ Programėle galite nustoti naudotis bet kada. Pilna versija lieka jūsų Google 
 
 Pinigus grąžinu, kai to reikalauja įstatymas, tarp jų – kai turite teisę atsisakyti pirkimo (6 skyrius) arba kai pilna versija neveikia taip, kaip aprašyta, ir turite teisę atgauti pinigus (8 skyrius). Google Play gali juos grąžinti ir pagal savo taisykles.
 
-Pinigus gaunate per Google Play tuo pačiu būdu, kuriuo mokėjote.
+Pinigai grąžinami per Google Play, paprastai tuo pačiu būdu, kuriuo mokėjote. Jei mokėjote grynaisiais, banko pavedimu ar kodu, Google Play juos gali grąžinti į jūsų Google Play likutį. Jei toks būdas jums netinka, parašykite man.
 
 ---
 
