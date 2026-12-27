@@ -17,7 +17,8 @@ Swipe2Cloud kuria [VARDAS PAVARDĖ] (Google Play – Wolf Bros), [ADRESAS], wolf
 - Jūsų nuotraukos ir vaizdo įrašai keliauja tiesiai iš telefono į **jūsų pačių Google Drive**. Aš jų negaunu ir nematau.
 - Duomenys, kurių programėlei reikia veikti, lieka jūsų telefone. Aš jų nerenku.
 - Programėlėje nėra reklamos, ir ji nestebi, kaip ja naudojatės. Jūsų duomenų neparduodu.
-- Duomenų gaunu tik tada, kai sutinkate siųsti klaidų ataskaitas, perkate pilną versiją arba man parašote.
+- Duomenų gaunu tik tada, kai sutinkate siųsti klaidų ataskaitas, perkate pilną versiją, man parašote arba paliekate atsiliepimą Google Play.
+- Galite paprašyti parodyti, ištaisyti ar ištrinti duomenis, kuriuos apie jus turiu (7 skyrius).
 
 ---
 
@@ -33,7 +34,7 @@ Už duomenis jūsų Google Drive atsako Google: žr. [Google privatumo politiką
 
 ## 3. Klaidų ataskaitos
 
-**Klaidų ataskaitos išjungtos, kol nesutinkate.** Pirmą kartą atidarius, programėlė paklausia, ar jas siųsti. Pasirinkimą galite bet kada pakeisti: **Settings → Send crash reports**. Jei nesutinkate, programėlė veikia lygiai taip pat.
+**Klaidų ataskaitos išjungtos, kol nesutinkate.** Pirmą kartą atidarius, programėlė paklausia, ar jas siųsti. Jei nesutinkate, ji veikia lygiai taip pat. Persigalvoti galite bet kada: **Settings → Send crash reports**.
 
 Jei sutinkate, įvykus klaidai programėlė išsiunčia ataskaitą. Ataskaitas naudoju tik klaidoms rasti ir taisyti.
 
@@ -44,7 +45,7 @@ Jei sutinkate, įvykus klaidai programėlė išsiunčia ataskaitą. Ataskaitas n
 - atsitiktiniai numeriai, pagal kuriuos matau, keliuose telefonuose klaida kartojasi;
 - kai kurioms klaidoms – koks tai buvo failas: nuotrauka ar vaizdo įrašas, apytikslis jo dydis, vardo ilgis ir kokių rūšių ženklai jame yra, bet niekada ne pats vardas.
 
-Kaip ir bet kurio interneto ryšio metu, ataskaitą gaunanti paslauga mato ir telefono IP adresą.
+Kaip ir bet kurio interneto ryšio metu, ataskaitą gaunanti Google paslauga mato ir telefono IP adresą.
 
 **Ataskaitoje niekada nėra** jūsų nuotraukų ar vaizdo įrašų, failų ar aplankų pavadinimų, jūsų Google paskyros, el. pašto adreso ir nieko apie pirkimą.
 
@@ -56,35 +57,63 @@ Ataskaitas mano pavedimu tvarko Google (Firebase Crashlytics). Google jas laiko 
 
 Mokėjimą tvarko Google Play. Jūsų kortelės ar banko duomenų aš nematau.
 
-Apie kiekvieną pirkimą Google Play man parodo užsakymo numerį, datą, būseną, produktą, kainą, mokesčius ir valiutą, pirkėjo šalį (kartais ir regioną, miestą, pašto kodą) ir telefono modelį. Google man gali perduoti ir jūsų vardą bei el. pašto adresą.
+**Ką matau.** Apie kiekvieną pirkimą Google Play man parodo:
 
-Šių duomenų reikia mūsų sutarčiai vykdyti, pavyzdžiui, jums atsakyti ar grąžinti pinigus, ir įrašams, kurių reikalauja mokesčių ir apskaitos teisė. Ji reikalauja juos saugoti **10 metų**. Mokesčių administratorius juos gali matyti, kai tai leidžia įstatymas.
+- užsakymo numerį, datą ir būseną;
+- produktą, kainą, mokesčius ir valiutą;
+- pirkėjo šalį, kartais ir regioną, miestą, pašto kodą;
+- telefono modelį.
+
+Google man gali perduoti ir jūsų vardą bei el. pašto adresą.
+
+**Kam to reikia.** Mūsų sutarčiai vykdyti, pavyzdžiui, jums atsakyti ar grąžinti pinigus, ir įrašams, kurių reikalauja mokesčių ir apskaitos teisė.
+
+**Kiek laiko laikau.** 10 metų – to reikalauja apskaitos taisyklės.
 
 ---
 
 ## 5. Laiškai ir atsiliepimai
 
-- **Laiškai.** Jei man parašote, jūsų el. pašto adresą ir žinutę naudoju tik jums atsakyti. Laikau juos, kol klausimas išspręstas. Jei tai skundas ar pretenzija – tol, kol dėl jų galima kreiptis į teismą. Jei klausimas apie pirkimą, tai darau vykdydamas mūsų sutartį, kitais atvejais – dėl teisėto intereso jums atsakyti ir ginti savo teises.
-- **Atsiliepimai.** Google Play man rodo jūsų atsiliepimą ir ten naudojamą vardą. Galiu į jį atsakyti – mano teisėtas interesas yra padėti naudotojams ir gerinti programėlę. Atsiliepimus saugo Google Play.
+**Laiškai.** Jei man parašote, jūsų el. pašto adresą ir žinutę naudoju tik jums atsakyti ir klausimui išspręsti. Jei klausimas apie pirkimą, tai darau vykdydamas mūsų sutartį. Kitais atvejais – dėl teisėto intereso jums atsakyti ir ginti savo teises.
+
+**Kiek laiko laikau:**
+
+- paprastus laiškus – kol klausimas išspręstas;
+- skundus ir prašymus grąžinti pinigus – 3 metus nuo išsprendimo;
+- pranešimus apie prarastus failus – iki 10 metų nuo tos programėlės versijos išleidimo.
+
+Tiek laiko dėl skundų ir prarastų failų galima kreiptis į teismą.
+
+**Atsiliepimai.** Google Play man rodo jūsų atsiliepimą ir ten naudojamą vardą. Kartais į atsiliepimus atsakau – mano teisėtas interesas yra padėti naudotojams ir gerinti programėlę. Atsiliepimus saugo Google Play.
 
 ---
 
 ## 6. Kur duomenys laikomi ir kas juos gauna
 
-- Naudojuosi Google paslaugomis: Firebase Crashlytics – klaidų ataskaitoms, Google Play – pardavimui, Gmail ir Google Drive – laiškams ir užsakymų įrašams.
-- Google duomenis gali tvarkyti ir už Europos ekonominės erdvės ribų, taip pat Jungtinėse Valstijose. Ji remiasi ES ir JAV duomenų privatumo sistema arba Europos Komisijos standartinėmis sutarčių sąlygomis. Plačiau: [Firebase sąlygos](https://firebase.google.com/terms/data-processing-terms) (anglų k.) ir [Google privatumo politika](https://policies.google.com/privacy?hl=lt).
-- Institucijai ar teismui duomenis perduodu tik tada, kai to reikalauja įstatymas arba kai ten nagrinėjamas mūsų ginčas.
-- Siunčiami duomenys šifruojami. Kitos programos negali perskaityti to, ką programėlė laiko jūsų telefone.
+- **Google.** Naudojuosi jos paslaugomis: Firebase Crashlytics – klaidų ataskaitoms, Google Play – pardavimui, Gmail ir Google Drive – laiškams ir užsakymų įrašams.
+- **Kitos šalys.** Google duomenis gali tvarkyti ir už Europos ekonominės erdvės ribų, taip pat Jungtinėse Valstijose. Ji remiasi ES ir JAV duomenų privatumo sistema arba Europos Komisijos standartinėmis sutarčių sąlygomis. Plačiau: [Firebase sąlygos](https://firebase.google.com/terms/data-processing-terms) (anglų k.) ir [Google privatumo politika](https://policies.google.com/privacy?hl=lt).
+- **Institucijos ir teismai.** Jiems duomenis, pavyzdžiui, mokesčių administratoriui – pirkimų įrašus, perduodu tik tada, kai to reikalauja įstatymas arba kai ten nagrinėjamas mūsų ginčas.
+- **Apsauga.** Siunčiami duomenys šifruojami. Kitos programos negali perskaityti to, ką programėlė laiko jūsų telefone.
 
 ---
 
 ## 7. Jūsų teisės
 
-Galite prašyti, kad parodyčiau jūsų asmens duomenis, juos ištaisyčiau, ištrinčiau, apribočiau jų naudojimą arba pateikčiau įprastu formatu. Sutikimą siųsti klaidų ataskaitas galite bet kada atšaukti; jau išsiųstoms ataskaitoms tai įtakos neturi.
+Galite prašyti, kad jūsų asmens duomenis:
+
+- parodyčiau;
+- ištaisyčiau;
+- ištrinčiau;
+- naudočiau ribotai;
+- pateikčiau įprastu formatu.
+
+Sutikimą siųsti klaidų ataskaitas galite atšaukti bet kada. Jau išsiųstoms ataskaitoms tai įtakos neturi.
 
 **Taip pat galite nesutikti**, kad naudočiau jūsų duomenis, kai remiuosi savo teisėtu interesu (5 skyrius).
 
-Rašykite wolfbros.100@gmail.com. Tai nemokama, atsakau per vieną mėnesį. Jei prašymas sudėtingas, gali prireikti dar iki dviejų mėnesių – tada pranešiu, kodėl. Negaliu ištrinti to, ką saugoti reikalauja įstatymas. Taip pat negaliu rasti konkretaus žmogaus klaidų ataskaitų, nes jose nematyti, kas jas siuntė.
+**Kaip kreiptis.** Rašykite wolfbros.100@gmail.com. Tai nemokama, atsakau per vieną mėnesį. Jei prašymas sudėtingas, gali prireikti dar iki dviejų mėnesių – tada pranešiu, kodėl.
+
+**Ko negaliu.** Ištrinti to, ką saugoti reikalauja įstatymas ar ko reikia ginčui spręsti, ir rasti konkretaus žmogaus klaidų ataskaitų – jose nematyti, kas jas siuntė.
 
 Jei atsakymas netenkina, galite pateikti skundą Valstybinei duomenų apsaugos inspekcijai ([vdai.lrv.lt](https://vdai.lrv.lt)) arba savo šalies duomenų apsaugos institucijai.
 
@@ -98,4 +127,4 @@ Programėlė skirta suaugusiesiems. Vaikų asmens duomenų sąmoningai nerenku. 
 
 ## 9. Politikos pakeitimai
 
-Jei ši politika pasikeičia iš esmės, programėlė parodo, kas pasikeitė, ir paprašo sutikti iš naujo.
+Naujausia politika visada yra šiame puslapyje. Jei pakeitimas svarbus, programėlė parodo, kas pasikeitė, ir paprašo sutikti iš naujo.

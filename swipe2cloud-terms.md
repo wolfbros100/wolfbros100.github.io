@@ -24,20 +24,20 @@ Swipe2Cloud is made and sold by **[FIRST NAME SURNAME]**. I work in Lithuania un
 
 ## 2. These Terms and your purchase
 
-These Terms apply when you use the app and when you buy its full version. You agree to them in the app. The [Privacy Policy](/swipe2cloud/privacy/) explains how your data is handled.
+These Terms apply when you use the app and when you buy its full version. You agree to them in the app. They do not reduce the rights the law gives you.
 
-These Terms do not reduce the rights the law gives you.
+The [Privacy Policy](/swipe2cloud/privacy/) explains how your data is handled.
 
 **How to buy the full version**
 
-1. In the app, you tap the button to buy.
+1. In the app, tap the button to buy.
 2. The Google Play window opens. It shows what you are buying, the price and the payment method.
 3. If you change your mind or made a mistake, close the window. Nothing is bought.
-4. If you confirm the purchase, Google sends you a confirmation by email. The contract is made when you receive it.
+4. If everything is right, confirm the purchase. Google sends you a confirmation by email. The contract is made when you receive it.
 
 **Good to know**
 
-- **A copy of these Terms:** you can save or print them. If they change later, write to me and I will send you the ones that applied when you bought.
+- **A copy of these Terms:** you can save or print them. If you later need the ones that applied when you bought, write to me and I will send them.
 - **Languages:** the terms of the purchase contract are available in Lithuanian and English.
 - **Countries and payment methods:** you can buy where Google Play offers the full version, with the payment methods Google Play offers in your country.
 
@@ -45,12 +45,12 @@ These Terms do not reduce the rights the law gives you.
 
 ## 3. What the app does
 
-- **You swipe right:** the photo or video is uploaded to the folder you chose in your Google Drive.
+- **You swipe right:** the photo or video is uploaded to the Google Drive folder you chose.
 - **You swipe left:** the file is marked to go to your phone's trash. It is not uploaded.
 - **When you finish:** the app offers to move the sorted files to your phone's trash. You confirm each move yourself in an Android window. The app offers uploaded files only after checking that they are already in your Google Drive.
 - **At one time** you can sort up to 500 files.
 
-Your photos and videos go straight from your phone to your Google Drive. I never receive or see them. In Google Drive, the app sees only the folders it created and the files it uploaded.
+Your photos and videos go straight from your phone to your Google Drive. I never receive or see them, and I get no rights to them. In Google Drive, the app sees only the folders it created and the files it uploaded.
 
 ---
 
@@ -71,10 +71,12 @@ Before you buy, check that your phone is suitable.
 
 **Full version.** This limit is gone. Everything else works the same.
 
-- **Price:** you see it, with taxes, in Google Play before you buy. You pay once; it is not a subscription. If the price changes later, it does not affect you.
+- **Price:** you see it, with taxes, in Google Play before you buy. You pay once; it is not a subscription. If the price changes later, you do not have to pay more.
 - **Payment:** Google Play handles it. I never see your card or bank details.
 - **Another phone:** the full version belongs to the Google account you bought it with. When you install the app again or on another phone, it is restored if Google Play uses the same account.
-- **How long it lasts:** for as long as I offer the app and it works (sections 9 and 13). Updates do not take the full version away.
+- **How long it lasts:** for as long as I offer the app and it works (sections 9 and 12). Updates do not take the full version away.
+
+You can stop using the app at any time. The full version stays with your Google account, so you can restore it later.
 
 ---
 
@@ -84,16 +86,13 @@ Before you buy, check that your phone is suitable.
 
 **You keep this right** if that agreement or acknowledgement was not obtained from you, or was not confirmed to you, for example by email. In that case, write to me within 14 days of the purchase; you do not have to give a reason. I will refund you within 14 days, and the app will go on working as the free version. The official text about this right and the form are in the annex.
 
-If the full version does not work as described, section 8 applies.
-
 ---
 
 ## 7. Refunds
 
-- If the full version does not work as described, you have the rights in section 8, including the right to a refund.
-- Otherwise I refund a purchase only when the law requires it.
-- Google Play may also refund a purchase under its own rules.
-- Refunds are made through Google Play, to the payment method you used.
+I refund a purchase when the law requires it. This includes when you have the right to cancel it (section 6), and when the full version does not work as described and you have the right to your money back (section 8). Google Play may also refund a purchase under its own rules.
+
+You get the money through Google Play, to the payment method you used.
 
 ---
 
@@ -101,31 +100,31 @@ If the full version does not work as described, section 8 applies.
 
 If you are a consumer in the European Economic Area, the law gives you a guarantee for digital content.
 
+- **How to contact me.** Write by email (section 1) and give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
 - **How long I am responsible.** In Lithuania, **2 years** from the purchase; in other countries, for as long as their law says, but not less than 2 years. I am responsible for a defect that already existed when you bought. If the defect appears within the first year, it is up to me to prove that the full version worked.
 - **What you can ask for.** First, that I fix the defect free of charge and within a reasonable time.
-- **When you can ask for a lower price or all your money back.** When the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious. You cannot end the contract for a minor defect.
+- **When you can ask for a lower price or all your money back.** When the defect cannot be fixed, I do not fix it within a reasonable time, I refuse to fix it, it comes back, or it is serious. If the defect is minor, you can ask for a lower price but not for all your money back.
 - **When you get the money.** Within 14 days of your request, through Google Play, free of any charge.
-- **How to contact me.** Write by email (section 1) and give the Google Play order number (it begins with "GPA.") or the email address of the Google account you bought with.
-- **What I may ask of you.** To find the cause, I may ask, for example, for your phone model and Android version, or to try something on your phone. I ask only for what is necessary and easiest for you. If you do not help, or your phone does not meet the requirements in section 4, it is up to you to prove the defect.
+- **What I may ask of you.** To find the cause, I may ask, for example, for your phone model and Android version, or to try something on your phone. I ask only for what is necessary and easiest for you. Without this help, or if your phone does not meet the requirements in section 4, it is up to you to prove the defect.
 
 ---
 
 ## 9. Updates
 
-For at least **2 years** from your purchase I release updates that keep the app secure and working with Android and Google Drive. You get them free of charge through Google Play.
+For at least **2 years** from your purchase I release updates that keep the app secure and working with Android and Google Drive. You get them free of charge through Google Play, which also shows what is new.
 
-If I tell you that an update is necessary and what happens without it, install it within a reasonable time. I am not responsible for a defect that exists only because you did not install it, unless my instructions misled you.
-
-If I decide to stop offering the app, I will say so in the app and on this page 3 months before. Your rights under section 8 remain.
+If I decide to stop offering the app, I will say so in the app and on this page 3 months before. You keep your rights under section 8.
 
 ---
 
 ## 10. How not to lose photos
 
+You decide which files to move to the trash or delete.
+
 - **Before you confirm a move to the trash and before you empty the trash**, check that everything you need is in your Google Drive.
 - Files you swipe left are not uploaded to Google Drive.
 - Files stay in the trash for a limited time set by Android. Until it ends, you can restore them, for example in your phone's gallery. After that, Android deletes them for good.
-- The app compares every uploaded file with the original. If they do not match, it removes the bad copy from Google Drive; the original stays on your phone and can be uploaded again.
+- The app compares every uploaded file with the original. If they do not match, it removes the bad copy from Google Drive; the original stays on your phone and you can upload it again.
 
 ---
 
@@ -137,43 +136,27 @@ If I decide to stop offering the app, I will say so in the app and on this page 
 
 ---
 
-## 12. Your photos
+## 12. Google services
 
-Your photos and videos stay yours. I get no rights to them.
-
----
-
-## 13. Google services
-
-The app needs Google Play, a Google account and Google Drive. Google's services have Google's own terms, and I do not control them. If Google changes something and the app stops working, I will try to fix it with an update. Your rights under section 8 remain.
+The app needs Google Play, a Google account and Google Drive. Google runs these services, and Google's own terms apply to them. If Google changes something and the app stops working, I will try to fix it with an update. You keep your rights under section 8.
 
 ---
 
-## 14. Liability
+## 13. Liability
 
 I am liable as the law provides. These Terms do not reduce my liability.
 
-You decide which files to move to the trash or delete. Before you do, make the check described in section 10.
+---
+
+## 14. Changes to these Terms
+
+I may change these Terms when the law, Google's or Android's requirements or the app's features change, for security, or to make the text clearer.
+
+The latest Terms are always on this page. If a change matters, the app shows you what changed and asks you to agree again.
 
 ---
 
-## 15. Changes to these Terms
-
-I may change these Terms only for a valid reason: a change in the law, in Google's or Android's requirements or in the app's features, for security, or to make the text clearer.
-
-- I will publish the new Terms on this page, and the updated app will show what changed and ask you to agree.
-- If you do not agree, you can stop using the app.
-- Changes do not take away a full version you bought. If a change to the app makes the full version noticeably worse for you, I will tell you in advance in the app and on this page. You can then end the contract within 30 days and get your money back, unless I let you go on using the unchanged version.
-
----
-
-## 16. If you no longer want to use the app
-
-You can stop using the app at any time. The full version stays with your Google account, so you can restore it later.
-
----
-
-## 17. Complaints
+## 15. Complaints
 
 Write to me first (section 1). I will answer within 14 days, free of charge. If I do not agree, I will explain why in writing and add copies of the documents.
 
@@ -181,7 +164,7 @@ If we cannot agree, you can turn to the State Consumer Rights Protection Authori
 
 ---
 
-## 18. Law and courts
+## 16. Law and courts
 
 Lithuanian law applies to these Terms. If you are a consumer, you also keep all the rights that the mandatory law of the country where you live gives you. You can also go to court in that country.
 
