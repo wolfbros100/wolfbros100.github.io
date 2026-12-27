@@ -85,7 +85,7 @@ Programėle galite nustoti naudotis bet kada. Pilna versija lieka jūsų Google 
 
 **Perkant per Google Play – paprastai ne.** Google Play nurodo, kad pirkdami skaitmeninį turinį sutinkate jį gauti iš karto ir patvirtinate, kad dėl to netenkate teisės per 14 dienų atsisakyti sutarties.
 
-**Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man. Pinigus grąžinsiu per 14 dienų nuo tos dienos, kai gausiu jūsų laišką, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir atsisakymo forma yra [šio puslapio pabaigoje](#priedas-oficialus-tekstas-apie-atsisakymą).
+**Ši teisė jums lieka**, jei tokio sutikimo ar patvirtinimo iš jūsų nebuvo gauta arba jums tai nebuvo patvirtinta, pavyzdžiui, el. laišku. Tada per 14 dienų nuo pirkimo parašykite man ir, kad rasčiau pirkimą, nurodykite Google Play užsakymo numerį. Pinigus grąžinsiu per 14 dienų nuo tos dienos, kai gausiu jūsų laišką, o programėlė toliau veiks kaip nemokama versija. Oficialus tekstas apie šią teisę ir atsisakymo forma yra [šio puslapio pabaigoje](#priedas-oficialus-tekstas-apie-atsisakymą).
 
 ---
 
